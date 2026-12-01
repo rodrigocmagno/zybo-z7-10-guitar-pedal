@@ -1,644 +1,3 @@
-17:04:15 **** Build of project guitar_pedal_platform ****
-buildplatform.bat 53237 guitar_pedal_platform  
-XSDB Server Channel: tcfchan#1
-Building the zynq_fsbl application.
-make -C zynq_fsbl_bsp
-
-make[1]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp'
-
-"Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
-
-make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
-tartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ax
-idma_v9_10/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axi
-dma_v9_10/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
-
-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
--eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
-ard -nostartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/co
-resightps_dcc_v1_6/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cor
-esightps_dcc_v1_6/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
-
-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
-bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
- -nostartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cp
-u_cortexa9_v2_8/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu
-_cortexa9_v2_8/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
-
-make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
-rtfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dd
-rps_v1_0/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddr
-ps_v1_0/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
-
-make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/de
-vcfg_v3_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dev
-cfg_v3_5/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
-
-make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
-rtfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dm
-aps_v2_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dma
-ps_v2_5/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
-
-make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
-tartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/em
-acps_v3_10/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ema
-cps_v3_10/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
-
-make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gp
-iops_v3_6/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpi
-ops_v3_6/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
-
-make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
-tfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gp
-io_v4_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpi
-o_v4_5/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/iic_v3_5/src"
-
-make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ii
-c_v3_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic
-_v3_5/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
-
-make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qs
-pips_v3_6/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qsp
-ips_v3_6/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-ugic_v4_1/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-gic_v4_1/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
-s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
-startfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-utimer_v2_1/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-timer_v2_1/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-uwdt_v2_1/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-wdt_v2_1/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
-
-make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
-tfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sd
-ps_v3_8/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdp
-s_v3_8/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
-
-make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
--as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
-nostartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/st
-andalone_v7_1/src'
-
-make[3]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/st
-andalone_v7_1/src/profile'
-
-make[3]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sta
-ndalone_v7_1/src/profile'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sta
-ndalone_v7_1/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
-
-make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ua
-rtps_v3_8/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uar
-tps_v3_8/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
-
-make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
-rtfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/us
-bps_v2_4/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usb
-ps_v2_4/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
-
-make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xa
-dcps_v2_3/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xad
-cps_v2_3/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
-
-make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xi
-lffs_v4_2/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xil
-ffs_v4_2/src'
-
-"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
-
-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
- "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
-artfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xi
-lrsa_v1_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xil
-rsa_v1_5/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
-
-make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
-tfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ax
-idma_v9_10/src'
-
-"Compiling axidma"
-
-arm-none-eabi-ar: creating ../../../lib/libxil.a
-make[3]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ax
-idma_v9_10/src'
-
-make[3]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axi
-dma_v9_10/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axi
-dma_v9_10/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
-
-make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
-bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
- -nostartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/co
-resightps_dcc_v1_6/src'
-
-"Compiling coresightps_dcc"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cor
-esightps_dcc_v1_6/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
-
-make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
-ostartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cp
-u_cortexa9_v2_8/src'
-
-"Compiling cpu_cortexa9"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu
-_cortexa9_v2_8/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
-
-make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
-iles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dd
-rps_v1_0/src'
-
-"Compiling ddrps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddr
-ps_v1_0/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
-
-make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/de
-vcfg_v3_5/src'
-
-"Compiling devcfg"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dev
-cfg_v3_5/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
-
-make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
-iles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dm
-aps_v2_5/src'
-
-"Compiling dmaps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dma
-ps_v2_5/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
-
-make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
-ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
-tfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/em
-acps_v3_10/src'
-
-"Compiling emacps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ema
-cps_v3_10/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
-
-make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gp
-iops_v3_6/src'
-
-"Compiling gpiops"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpi
-ops_v3_6/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
-
-make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
-HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
-les -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gp
-io_v4_5/src'
-
-"Compiling gpio"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpi
-o_v4_5/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/iic_v3_5/src"
-
-make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARCH
-IVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfil
-es -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ii
-c_v3_5/src'
-
-"Compiling iic"
-
-make[3]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ii
-c_v3_5/src'
-
-make[3]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic
-_v3_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic
-_v3_5/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
-
-make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qs
-pips_v3_6/src'
-
-"Compiling qspips"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qsp
-ips_v3_6/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-ugic_v4_1/src'
-
-"Compiling scugic"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-gic_v4_1/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
-"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
-rtfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-utimer_v2_1/src'
-
-"Compiling scutimer"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-timer_v2_1/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
-
-make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sc
-uwdt_v2_1/src'
-
-"Compiling scuwdt"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scu
-wdt_v2_1/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
-
-make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
-HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
-les -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sd
-ps_v3_8/src'
-
-"Compiling sdps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdp
-s_v3_8/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
-
-make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
-" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
-tartfiles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/st
-andalone_v7_1/src'
-
-"Compiling standalone"
-
-In file included from usleep.c:54:
-xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-In file included from xil_sleeptimer.c:52:
-xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-In file included from xtime_l.c:47:
-xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-In file included from sleep.c:51:
-xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sta
-ndalone_v7_1/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
-
-make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ua
-rtps_v3_8/src'
-
-"Compiling uartps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uar
-tps_v3_8/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
-
-make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
-CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
-iles -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/us
-bps_v2_4/src'
-
-"Compiling usbps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usb
-ps_v2_4/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
-
-make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xa
-dcps_v2_3/src'
-
-"Compiling xadcps"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xad
-cps_v2_3/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
-
-make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xi
-lffs_v4_2/src'
-
-"Compiling XilFFs Library"
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xil
-ffs_v4_2/src'
-
-"Running Make libs in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
-
-make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
-RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
-files -g -Wall -Wextra"
-
-make[2]: Entering directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xi
-lrsa_v1_5/src'
-
-make[2]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xil
-rsa_v1_5/src'
-
-'Finished building libraries'
-
-make[1]: Leaving directory 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp'
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c sd.c -o sd.o -Izynq_fsbl_bsp/ps7_cortexa9_0/
-include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nand.c -o nand.o -Izynq_fsbl_bsp/ps7_cortexa
-9_0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nor.c -o nor.o -Izynq_fsbl_bsp/ps7_cortexa9_
-0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c image_mover.c -o image_mover.o -Izynq_fsbl_b
-sp/ps7_cortexa9_0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c md5.c -o md5.o -Izynq_fsbl_bsp/ps7_cortexa9_
-0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_hooks.c -o fsbl_hooks.o -Izynq_fsbl_bsp
-/ps7_cortexa9_0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c main.c -o main.o -Izynq_fsbl_bsp/ps7_cortexa
-9_0/include -I.
-
-In file included from main.c:135:
-zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c rsa.c -o rsa.o -Izynq_fsbl_bsp/ps7_cortexa9_
-0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c qspi.c -o qspi.o -Izynq_fsbl_bsp/ps7_cortexa
-9_0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c ps7_init.c -o ps7_init.o -Izynq_fsbl_bsp/ps7
-_cortexa9_0/include -I.
-
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c pcap.c -o pcap.o -Izynq_fsbl_bsp/ps7_cortexa
-9_0/include -I.
-
-In file included from pcap.c:98:
-zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
- #pragma message ("For the sleep routines, Global timer is being used")
-         ^~~~~~~
-arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_handoff.S -o fsbl_handoff.o -Izynq_fsbl
-_bsp/ps7_cortexa9_0/include -I.
-
-arm-none-eabi-gcc -o executable.elf  sd.o  nand.o  nor.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  rsa.o  qspi.o  ps7_init.o
-  pcap.o  fsbl_handoff.o -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=
-hard -Wl,-build-id=none -specs=Xilinx.spec  -lrsa -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxi
-l,-lgcc,-lc,--end-group -Wl,--start-group,-lrsa,-lxil,-lgcc,-lc,--end-group                                       -Wl,--gc-sect
-ions -Lzynq_fsbl_bsp/ps7_cortexa9_0/lib -L./ -Tlscript.ld
-
 Building the BSP Library for domain  - standalone_domain on processor ps7_cortexa9_0
 "Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
 
@@ -933,19 +292,7 @@ Nothing to build in platform 'guitar_pedal_platform'
 
 Nothing to build in platform 'guitar_pedal_platform'
 
-Nothing to build in platform 'guitar_pedal_platform'
-
-Nothing to build in platform 'guitar_pedal_platform'
-
-Nothing to build in platform 'guitar_pedal_platform'
-
-Nothing to build in platform 'guitar_pedal_platform'
-
-Nothing to build in platform 'guitar_pedal_platform'
-
-Nothing to build in platform 'guitar_pedal_platform'
-
-22:46:21 **** Build of configuration Debug for project guitar_pedal_app ****
+15:02:21 **** Build of configuration Debug for project guitar_pedal_app ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
@@ -953,181 +300,37 @@ a9-linaro-pre-build-step
 make --no-print-directory main-build
 'Building file: ../src/userio/userio.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/userio/userio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/userio/userio.d" -MT"src/userio/userio.o" -o "src/userio/userio.o" "../src/userio/userio.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/userio/userio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/userio/userio.d" -MT"src/userio/userio.o" -o "src/userio/userio.o" "../src/userio/userio.c"
 'Finished building: ../src/userio/userio.c'
 ' '
 'Building file: ../src/intc/intc.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/intc/intc.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/intc/intc.d" -MT"src/intc/intc.o" -o "src/intc/intc.o" "../src/intc/intc.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/intc/intc.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/intc/intc.d" -MT"src/intc/intc.o" -o "src/intc/intc.o" "../src/intc/intc.c"
 'Finished building: ../src/intc/intc.c'
 ' '
 'Building file: ../src/iic/iic.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/iic/iic.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/iic/iic.d" -MT"src/iic/iic.o" -o "src/iic/iic.o" "../src/iic/iic.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/iic/iic.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/iic/iic.d" -MT"src/iic/iic.o" -o "src/iic/iic.o" "../src/iic/iic.c"
 'Finished building: ../src/iic/iic.c'
 ' '
 'Building file: ../src/dma/dma.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dma/dma.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/dma/dma.d" -MT"src/dma/dma.o" -o "src/dma/dma.o" "../src/dma/dma.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dma/dma.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/dma/dma.d" -MT"src/dma/dma.o" -o "src/dma/dma.o" "../src/dma/dma.c"
 'Finished building: ../src/dma/dma.c'
 ' '
 'Building file: ../src/audio/audio.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/audio/audio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/audio/audio.d" -MT"src/audio/audio.o" -o "src/audio/audio.o" "../src/audio/audio.c"
-../src/audio/audio.c: In function 'fnAudioStartupConfig':
-../src/audio/audio.c:90:9: error: expected specifier-qualifier-list at end of input
-         u8 reg;
-         ^~
-../src/audio/audio.c:90:9: error: expected declaration or statement at end of input
-../src/audio/audio.c:88:18: warning: unused variable 'i' [-Wunused-variable]
-     unsigned int i;
-                  ^
-../src/audio/audio.c:87:9: warning: unused variable 'clock_config' [-Wunused-variable]
-     u32 clock_config;
-         ^~~~~~~~~~~~
-../src/audio/audio.c:90:9: warning: control reaches end of non-void function [-Wreturn-type]
-         u8 reg;
-         ^~
-make[1]: *** [src/audio/subdir.mk:20: src/audio/audio.o] Error 1
-make: *** [makefile:39: all] Error 2
-Nothing to build in platform 'guitar_pedal_platform'
-
-22:48:13 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-'Building file: ../src/audio/audio.c'
-'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/audio/audio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/audio/audio.d" -MT"src/audio/audio.o" -o "src/audio/audio.o" "../src/audio/audio.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/audio/audio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/audio/audio.d" -MT"src/audio/audio.o" -o "src/audio/audio.o" "../src/audio/audio.c"
 'Finished building: ../src/audio/audio.c'
 ' '
 'Building file: ../src/main.c'
 'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
 'Finished building: ../src/main.c'
 ' '
 'Building target: guitar_pedal_app.elf'
 'Invoking: ARM v7 gcc linker'
-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
-'Finished building target: guitar_pedal_app.elf'
-' '
-'Invoking: ARM v7 Print Size'
-arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
-   text	   data	    bss	    dec	    hex	filename
-  58116	   3496	  33568	  95180	  173cc	guitar_pedal_app.elf
-'Finished building: guitar_pedal_app.elf.size'
-' '
-22:48:21 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-make[1]: Nothing to be done for 'main-build'.
-22:48:25 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-make[1]: Nothing to be done for 'main-build'.
-22:49:40 **** Build of configuration Debug for project guitar_pedal_app_system ****
-make all 
-Generating bif file for the system project
-generate_system_bif.bat 53237 C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
-sdcard_gen --xpfm C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
-creating BOOT.BIN using C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
-Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
-Nothing to build in platform 'guitar_pedal_platform'
-
-13:43:32 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-'Building file: ../src/main.c'
-'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
-../src/main.c: In function 'process_received_block':
-../src/main.c:159:5: warning: implicit declaration of function 'process_effects' [-Wimplicit-function-declaration]
-     process_effects(
-     ^~~~~~~~~~~~~~~
-At top level:
-../src/main.c:112:12: warning: 'chorus_mock' defined but not used [-Wunused-function]
- static u32 chorus_mock(u32 sample)
-            ^~~~~~~~~~~
-../src/main.c:107:12: warning: 'delay_mock' defined but not used [-Wunused-function]
- static u32 delay_mock(u32 sample)
-            ^~~~~~~~~~
-../src/main.c:102:12: warning: 'tremolo_mock' defined but not used [-Wunused-function]
- static u32 tremolo_mock(u32 sample)
-            ^~~~~~~~~~~~
-../src/main.c:97:12: warning: 'drive_mock' defined but not used [-Wunused-function]
- static u32 drive_mock(u32 sample)
-            ^~~~~~~~~~
-'Finished building: ../src/main.c'
-' '
-'Building target: guitar_pedal_app.elf'
-'Invoking: ARM v7 gcc linker'
-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
-c:/xilinx/vitis/2019.2/gnu/aarch32/nt/gcc-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/8.2.0/../../../../arm-none-eabi/bin/ld.exe: ./src/main.o: in function `process_received_block':
-C:\PSN50-VF\vitis_workspace\guitar_pedal_app\Debug/../src/main.c:159: undefined reference to `process_effects'
-collect2.exe: error: ld returned 1 exit status
-make[1]: *** [makefile:48: guitar_pedal_app.elf] Error 1
-make: *** [makefile:39: all] Error 2
-13:44:58 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-'Building file: ../src/main.c'
-'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
-'Finished building: ../src/main.c'
-' '
-'Building target: guitar_pedal_app.elf'
-'Invoking: ARM v7 gcc linker'
-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
-'Finished building target: guitar_pedal_app.elf'
-' '
-'Invoking: ARM v7 Print Size'
-arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
-   text	   data	    bss	    dec	    hex	filename
-  58548	   3496	  33568	  95612	  1757c	guitar_pedal_app.elf
-'Finished building: guitar_pedal_app.elf.size'
-' '
-13:45:05 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-make[1]: Nothing to be done for 'main-build'.
-13:45:08 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
-make all 
-Generating bif file for the system project
-generate_system_bif.bat 53237 C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
-sdcard_gen --xpfm C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
-creating BOOT.BIN using C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
-Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
-14:12:57 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
-make all 
-make --no-print-directory pre-build
-a9-linaro-pre-build-step
-' '
-make --no-print-directory main-build
-'Building file: ../src/main.c'
-'Invoking: ARM v7 gcc compiler'
-arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
-'Finished building: ../src/main.c'
-' '
-'Building target: guitar_pedal_app.elf'
-'Invoking: ARM v7 gcc linker'
-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
 'Finished building target: guitar_pedal_app.elf'
 ' '
 'Invoking: ARM v7 Print Size'
@@ -1136,17 +339,2466 @@ arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
   59212	   3496	  33568	  96276	  17814	guitar_pedal_app.elf
 'Finished building: guitar_pedal_app.elf.size'
 ' '
-14:13:03 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+15:02:25 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
 make all 
 make --no-print-directory pre-build
 a9-linaro-pre-build-step
 ' '
 make --no-print-directory main-build
 make[1]: Nothing to be done for 'main-build'.
-14:13:05 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+15:02:26 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+15:02:28 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+Nothing to build in platform 'guitar_pedal_platform'
+
+15:02:30 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+15:05:38 **** Clean-only build of project guitar_pedal_platform ****
+buildplatform.bat 62504 guitar_pedal_platform clean 
+XSDB Server Channel: tcfchan#5
+Cleaning the zynq_fsbl application.
+rm -rf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  nor.o  qspi.o  rsa.o  ps7_init.o  pcap.o  fsbl_handoff.o zynq
+_fsbl_bsp/ps7_cortexa9_0/lib/libxil.a executable.elf *.o
+
+Cleaning the zynq_fsbl application, bsp
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s clean 
+
+rm -f ps7_cortexa9_0/lib/libxil.a
+
+Cleaning the BSP for domain  - standalone_domain
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s clean 
+
+rm -f ps7_cortexa9_0/lib/libxil.a
+
+15:05:44 **** Build of project guitar_pedal_platform ****
+buildplatform.bat 62504 guitar_pedal_platform  
+XSDB Server Channel: tcfchan#6
+Building the zynq_fsbl application.
+make -C zynq_fsbl_bsp
+
+make[1]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp'
+
+"Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+ard -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+startfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src/profile'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src/profile'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Compiling axidma"
+
+arm-none-eabi-ar: creating ../../../lib/libxil.a
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Compiling coresightps_dcc"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+ostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Compiling cpu_cortexa9"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Compiling ddrps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Compiling devcfg"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Compiling dmaps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Compiling emacps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Compiling gpiops"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Compiling gpio"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARCH
+IVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfil
+es -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Compiling iic"
+
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Compiling qspips"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Compiling scugic"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Compiling scutimer"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Compiling scuwdt"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Compiling sdps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Compiling standalone"
+
+In file included from usleep.c:54:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xil_sleeptimer.c:52:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xtime_l.c:47:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from sleep.c:51:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Compiling uartps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Compiling usbps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Compiling xadcps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Compiling XilFFs Library"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+'Finished building libraries'
+
+make[1]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp'
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c sd.c -o sd.o -Izynq_fsbl_bsp/ps7_cortexa9_0/
+include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nand.c -o nand.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c image_mover.c -o image_mover.o -Izynq_fsbl_b
+sp/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c md5.c -o md5.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_hooks.c -o fsbl_hooks.o -Izynq_fsbl_bsp
+/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c main.c -o main.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+In file included from main.c:135:
+zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c rsa.c -o rsa.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nor.c -o nor.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c qspi.c -o qspi.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c ps7_init.c -o ps7_init.o -Izynq_fsbl_bsp/ps7
+_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c pcap.c -o pcap.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+In file included from pcap.c:98:
+zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_handoff.S -o fsbl_handoff.o -Izynq_fsbl
+_bsp/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -o executable.elf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  rsa.o  nor.o  qspi.o  ps7_init.o
+  pcap.o  fsbl_handoff.o -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=
+hard -Wl,-build-id=none -specs=Xilinx.spec  -lrsa -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxi
+l,-lgcc,-lc,--end-group -Wl,--start-group,-lrsa,-lxil,-lgcc,-lc,--end-group                                       -Wl,--gc-sect
+ions -Lzynq_fsbl_bsp/ps7_cortexa9_0/lib -L./ -Tlscript.ld
+
+Building the BSP Library for domain  - standalone_domain on processor ps7_cortexa9_0
+"Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+ard -nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+startfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Compiling axidma"
+
+arm-none-eabi-ar: creating ../../../lib/libxil.a
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+"Compiling coresightps_dcc"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+ostartfiles -g -Wall -Wextra"
+
+"Compiling cpu_cortexa9"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling ddrps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling devcfg"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling dmaps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Compiling emacps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling gpiops"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+"Compiling gpio"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARCH
+IVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfil
+es -g -Wall -Wextra"
+
+"Compiling iic"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling qspips"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling scugic"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Compiling scutimer"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling scuwdt"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+"Compiling sdps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Compiling standalone"
+
+In file included from usleep.c:54:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xil_sleeptimer.c:52:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xtime_l.c:47:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from sleep.c:51:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling uartps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling usbps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling xadcps"
+
+'Finished building libraries'
+
+15:06:51 **** Clean-only build of configuration Debug for project guitar_pedal_app ****
+make clean 
+rm -rf  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o  ./src/userio/userio.d  ./src/intc/intc.d  ./src/iic/iic.d  ./src/dma/dma.d  ./src/audio/audio.d  ./src/main.d  guitar_pedal_app.elf.size  guitar_pedal_app.elf
+' '
+15:06:55 **** Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/userio/userio.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/userio/userio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/userio/userio.d" -MT"src/userio/userio.o" -o "src/userio/userio.o" "../src/userio/userio.c"
+'Finished building: ../src/userio/userio.c'
+' '
+'Building file: ../src/intc/intc.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/intc/intc.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/intc/intc.d" -MT"src/intc/intc.o" -o "src/intc/intc.o" "../src/intc/intc.c"
+'Finished building: ../src/intc/intc.c'
+' '
+'Building file: ../src/iic/iic.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/iic/iic.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/iic/iic.d" -MT"src/iic/iic.o" -o "src/iic/iic.o" "../src/iic/iic.c"
+'Finished building: ../src/iic/iic.c'
+' '
+'Building file: ../src/dma/dma.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dma/dma.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/dma/dma.d" -MT"src/dma/dma.o" -o "src/dma/dma.o" "../src/dma/dma.c"
+'Finished building: ../src/dma/dma.c'
+' '
+'Building file: ../src/audio/audio.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/audio/audio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/audio/audio.d" -MT"src/audio/audio.o" -o "src/audio/audio.o" "../src/audio/audio.c"
+'Finished building: ../src/audio/audio.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  59212	   3496	  33568	  96276	  17814	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+15:07:01 **** Clean-only build of configuration Debug for project guitar_pedal_app_system ****
+make clean 
+rm -rf ./_sds
+rm -rf sd_card
+rm -f system.bif
+15:07:03 **** Build of configuration Debug for project guitar_pedal_app_system ****
 make all 
 Generating bif file for the system project
-generate_system_bif.bat 53237 C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
-sdcard_gen --xpfm C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
-creating BOOT.BIN using C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
-Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+generate_system_bif.bat 62504 C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+xpfm path is not valid
+    invoked from within
+"::tcf::eval -progress {apply {{msg} {puts $msg}}} {tcf_send_command tcfchan#0 xsdb eval s es {{::scw::generate_bif -xpfm C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm -domains standalone_domain -bifpath C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif}}}"
+    (procedure "::tcf::send_command" line 4)
+    invoked from within
+"tcf send_command $::xsdb::curchan xsdb eval s es [list "::scw::generate_bif $GENERATE_BIF_ARGS"]"
+    (file "C:/Xilinx/Vitis/2019.2\scripts\vitis\util\generate_system_bif.tcl" line 25)
+make: *** [makefile:36: sd_card] Error 1
+15:11:56 **** Clean-only build of project guitar_pedal_platform ****
+buildplatform.bat 63641 guitar_pedal_platform clean 
+XSDB Server Channel: tcfchan#1
+Reading the platform  : "guitar_pedal_platform"
+Cleaning the zynq_fsbl application.
+rm -rf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  nor.o  qspi.o  rsa.o  ps7_init.o  pcap.o  fsbl_handoff.o zynq
+_fsbl_bsp/ps7_cortexa9_0/lib/libxil.a executable.elf *.o
+
+Cleaning the zynq_fsbl application, bsp
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s clean 
+
+rm -f ps7_cortexa9_0/lib/libxil.a
+
+Cleaning the BSP for domain  - standalone_domain
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s clean 
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s clean 
+
+rm -f ps7_cortexa9_0/lib/libxil.a
+
+15:12:09 **** Build of project guitar_pedal_platform ****
+buildplatform.bat 63641 guitar_pedal_platform  
+XSDB Server Channel: tcfchan#2
+Building the zynq_fsbl application.
+make -C zynq_fsbl_bsp
+
+make[1]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp'
+
+"Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+ard -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+startfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src/profile'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src/profile'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Running Make include in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Compiling axidma"
+
+arm-none-eabi-ar: creating ../../../lib/libxil.a
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/axidma_v9_10/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Compiling coresightps_dcc"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+ostartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Compiling cpu_cortexa9"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Compiling ddrps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/ddrps_v1_0/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Compiling devcfg"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/devcfg_v3_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Compiling dmaps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/dmaps_v2_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Compiling emacps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/emacps_v3_10/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Compiling gpiops"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpiops_v3_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Compiling gpio"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/gpio_v4_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARCH
+IVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfil
+es -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Compiling iic"
+
+make[3]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[3]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/iic_v3_5/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Compiling qspips"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/qspips_v3_6/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Compiling scugic"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scugic_v4_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Compiling scutimer"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scutimer_v2_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Compiling scuwdt"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/scuwdt_v2_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Compiling sdps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/sdps_v3_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Compiling standalone"
+
+In file included from usleep.c:54:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xil_sleeptimer.c:52:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xtime_l.c:47:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from sleep.c:51:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/standalone_v7_1/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Compiling uartps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/uartps_v3_8/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Compiling usbps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/usbps_v2_4/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Compiling xadcps"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xadcps_v2_3/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xilffs_v4_2/src"
+
+make -C ps7_cortexa9_0/libsrc/xilffs_v4_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Compiling XilFFs Library"
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilffs_v4_2/src'
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xilrsa_v1_5/src"
+
+make -C ps7_cortexa9_0/libsrc/xilrsa_v1_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+make[2]: Entering directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_f
+sbl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+make[2]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_5/src'
+
+'Finished building libraries'
+
+make[1]: Leaving directory 'C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/zynq_fs
+bl/zynq_fsbl_bsp'
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c sd.c -o sd.o -Izynq_fsbl_bsp/ps7_cortexa9_0/
+include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nand.c -o nand.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c image_mover.c -o image_mover.o -Izynq_fsbl_b
+sp/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c md5.c -o md5.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_hooks.c -o fsbl_hooks.o -Izynq_fsbl_bsp
+/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c main.c -o main.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+In file included from main.c:135:
+zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c rsa.c -o rsa.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c nor.c -o nor.o -Izynq_fsbl_bsp/ps7_cortexa9_
+0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c qspi.c -o qspi.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c ps7_init.c -o ps7_init.o -Izynq_fsbl_bsp/ps7
+_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c pcap.c -o pcap.o -Izynq_fsbl_bsp/ps7_cortexa
+9_0/include -I.
+
+In file included from pcap.c:98:
+zynq_fsbl_bsp/ps7_cortexa9_0/include/xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+arm-none-eabi-gcc -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -c fsbl_handoff.S -o fsbl_handoff.o -Izynq_fsbl
+_bsp/ps7_cortexa9_0/include -I.
+
+arm-none-eabi-gcc -o executable.elf  sd.o  nand.o  image_mover.o  md5.o  fsbl_hooks.o  main.o  rsa.o  nor.o  qspi.o  ps7_init.o
+  pcap.o  fsbl_handoff.o -MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard   -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=
+hard -Wl,-build-id=none -specs=Xilinx.spec  -lrsa -Wl,--start-group,-lxil,-lgcc,-lc,--end-group -Wl,--start-group,-lxilffs,-lxi
+l,-lgcc,-lc,--end-group -Wl,--start-group,-lrsa,-lxil,-lgcc,-lc,--end-group                                       -Wl,--gc-sect
+ions -Lzynq_fsbl_bsp/ps7_cortexa9_0/lib -L./ -Tlscript.ld
+
+Building the BSP Library for domain  - standalone_domain on processor ps7_cortexa9_0
+"Running Make include in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none
+-eabi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=h
+ard -nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-a
+s" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -no
+startfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi
+-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -
+nostartfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as"
+ "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nost
+artfiles -g -Wall -Wextra"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/axidma_v9_10/src"
+
+make -C ps7_cortexa9_0/libsrc/axidma_v9_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Compiling axidma"
+
+arm-none-eabi-ar: creating ../../../lib/libxil.a
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src"
+
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-ea
+bi-as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard
+ -nostartfiles -g -Wall -Wextra"
+
+"Compiling coresightps_dcc"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src"
+
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-
+as" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -n
+ostartfiles -g -Wall -Wextra"
+
+"Compiling cpu_cortexa9"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling ddrps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling devcfg"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_5/src"
+
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling dmaps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/emacps_v3_10/src"
+
+make -C ps7_cortexa9_0/libsrc/emacps_v3_10/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "
+ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostar
+tfiles -g -Wall -Wextra"
+
+"Compiling emacps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpiops_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/gpiops_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling gpiops"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_5/src"
+
+make -C ps7_cortexa9_0/libsrc/gpio_v4_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+"Compiling gpio"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/iic_v3_5/src"
+
+make -C ps7_cortexa9_0/libsrc/iic_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARCH
+IVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfil
+es -g -Wall -Wextra"
+
+"Compiling iic"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/qspips_v3_6/src"
+
+make -C ps7_cortexa9_0/libsrc/qspips_v3_6/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling qspips"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v4_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scugic_v4_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling scugic"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" 
+"ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nosta
+rtfiles -g -Wall -Wextra"
+
+"Compiling scutimer"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling scuwdt"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/sdps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/sdps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "ARC
+HIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfi
+les -g -Wall -Wextra"
+
+"Compiling sdps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v7_1/src"
+
+make -C ps7_cortexa9_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as
+" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nos
+tartfiles -g -Wall -Wextra"
+
+"Compiling standalone"
+
+In file included from usleep.c:54:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xil_sleeptimer.c:52:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from xtime_l.c:47:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+In file included from sleep.c:51:
+xtime_l.h:85:9: note: #pragma message: For the sleep routines, Global timer is being used
+ #pragma message ("For the sleep routines, Global timer is being used")
+         ^~~~~~~
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_8/src"
+
+make -C ps7_cortexa9_0/libsrc/uartps_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling uartps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/usbps_v2_4/src"
+
+make -C ps7_cortexa9_0/libsrc/usbps_v2_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "AR
+CHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartf
+iles -g -Wall -Wextra"
+
+"Compiling usbps"
+
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_3/src"
+
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ASSEMBLER=arm-none-eabi-as" "A
+RCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostart
+files -g -Wall -Wextra"
+
+"Compiling xadcps"
+
+'Finished building libraries'
+
+15:13:06 **** Clean-only build of configuration Debug for project guitar_pedal_app ****
+make clean 
+rm -rf  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o  ./src/userio/userio.d  ./src/intc/intc.d  ./src/iic/iic.d  ./src/dma/dma.d  ./src/audio/audio.d  ./src/main.d  guitar_pedal_app.elf.size  guitar_pedal_app.elf
+' '
+15:13:10 **** Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/userio/userio.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/userio/userio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/userio/userio.d" -MT"src/userio/userio.o" -o "src/userio/userio.o" "../src/userio/userio.c"
+'Finished building: ../src/userio/userio.c'
+' '
+'Building file: ../src/intc/intc.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/intc/intc.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/intc/intc.d" -MT"src/intc/intc.o" -o "src/intc/intc.o" "../src/intc/intc.c"
+'Finished building: ../src/intc/intc.c'
+' '
+'Building file: ../src/iic/iic.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/iic/iic.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/iic/iic.d" -MT"src/iic/iic.o" -o "src/iic/iic.o" "../src/iic/iic.c"
+'Finished building: ../src/iic/iic.c'
+' '
+'Building file: ../src/dma/dma.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dma/dma.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/dma/dma.d" -MT"src/dma/dma.o" -o "src/dma/dma.o" "../src/dma/dma.c"
+'Finished building: ../src/dma/dma.c'
+' '
+'Building file: ../src/audio/audio.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/audio/audio.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/audio/audio.d" -MT"src/audio/audio.o" -o "src/audio/audio.o" "../src/audio/audio.c"
+'Finished building: ../src/audio/audio.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  59212	   3496	  33568	  96276	  17814	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+15:13:16 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 63641 C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+16:29:23 **** Incremental Build of project guitar_pedal_platform ****
+buildplatform.bat 63641 guitar_pedal_platform no_domain_build 
+XSDB Server Channel: tcfchan#5
+16:29:27 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building file: ../src/dma/dma.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dma/dma.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/dma/dma.d" -MT"src/dma/dma.o" -o "src/dma/dma.o" "../src/dma/dma.c"
+'Finished building: ../src/dma/dma.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60312	   3496	  33568	  97376	  17c60	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+16:29:32 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+16:30:32 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 63641 C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+Nothing to build in platform 'guitar_pedal_platform'
+
+16:33:29 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60312	   3496	  33568	  97376	  17c60	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+16:33:33 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+16:33:37 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 63641 C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+16:41:50 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60312	   3496	  33568	  97376	  17c60	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+16:41:58 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+16:42:01 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 63641 C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+16:47:49 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60312	   3496	  33568	  97376	  17c60	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+18:11:04 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60912	   3504	  33584	  98000	  17ed0	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+18:14:52 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60940	   3504	  33584	  98028	  17eec	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+18:14:57 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+make[1]: Nothing to be done for 'main-build'.
+18:14:59 **** Incremental Build of configuration Debug for project guitar_pedal_app_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 63641 C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm standalone_domain C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+sdcard_gen --xpfm C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm --sys_config guitar_pedal_platform --bif C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif --bitstream C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+creating BOOT.BIN using C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+Running C:/Xilinx/Vitis/2019.2/bin/bootgen  -image C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+18:17:27 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60940	   3504	  33584	  98028	  17eec	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '
+18:21:42 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/effects/effects.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/effects/effects.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/effects/effects.d" -MT"src/effects/effects.o" -o "src/effects/effects.o" "../src/effects/effects.c"
+'Finished building: ../src/effects/effects.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+'Finished building: ../src/main.c'
+' '
+'Building target: guitar_pedal_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf"  ./src/userio/userio.o  ./src/intc/intc.o  ./src/iic/iic.o  ./src/effects/effects.o  ./src/dma/dma.o  ./src/audio/audio.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: guitar_pedal_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size guitar_pedal_app.elf  |tee "guitar_pedal_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  60940	   3504	  33584	  98028	  17eec	guitar_pedal_app.elf
+'Finished building: guitar_pedal_app.elf.size'
+' '

@@ -1,0 +1,54 @@
+#include "effects.h"
+#include <stdint.h>
+
+#define DRIVE_GAIN      3
+#define DRIVE_THRESHOLD 6291456
+
+typedef enum {
+    MODE_VOLUME = 0,
+    MODE_DRIVE,
+    MODE_TREMOLO,
+    MODE_DELAY,
+    MODE_CHORUS,
+    MODE_COUNT
+} control_mode_t;
+
+static control_mode_t current_mode = MODE_VOLUME;
+
+static const char * const mode_names[] = {
+    "Master Volume",
+    "Drive",
+    "Tremolo",
+    "Delay",
+    "Chorus"
+};
+
+#define DRIVE_GAIN_MIN  1U
+#define DRIVE_GAIN_MAX  8U
+
+static u32 drive_gain = 3U;
+
+u32 effect_drive(u32 sample)
+{
+    int32_t x = (int32_t)(sample & 0x00FFFFFFU);
+    int32_t y;
+
+    /* PCM24 to signed 32-bit */
+    if (x & 0x00800000) {
+        x -= 0x01000000;
+    }
+
+    /* Amplification */
+    y = x * DRIVE_GAIN;
+
+    /* Symmetric hard clipping */
+    if (y > DRIVE_THRESHOLD) {
+        y = DRIVE_THRESHOLD;
+    }
+    else if (y < -DRIVE_THRESHOLD) {
+        y = -DRIVE_THRESHOLD;
+    }
+
+    /* Convert back to PCM24 */
+    return (u32)y & 0x00FFFFFFU;
+}

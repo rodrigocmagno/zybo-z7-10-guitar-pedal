@@ -1,0 +1,34 @@
+#include "effects.h"
+#include <stdint.h>
+
+#define DRIVE_THRESHOLD 6291456
+
+u32 effect_drive(u32 sample, u32 gain)
+{
+    int32_t x = (int32_t)(sample & 0x00FFFFFFU);
+    int32_t y;
+
+    /* PCM24 to signed 32-bit. */
+    if (x & 0x00800000) {
+        x -= 0x01000000;
+    }
+
+    /* Bound the gain even if called outside the UI. */
+    if (gain < DRIVE_GAIN_MIN) {
+        gain = DRIVE_GAIN_MIN;
+    } else if (gain > DRIVE_GAIN_MAX) {
+        gain = DRIVE_GAIN_MAX;
+    }
+
+    /* Variable gain; the product fits in int32_t for gain 1..8. */
+    y = x * (int32_t)gain;
+
+    /* Symmetric hard clipping, fixed threshold. */
+    if (y > DRIVE_THRESHOLD) {
+        y = DRIVE_THRESHOLD;
+    } else if (y < -DRIVE_THRESHOLD) {
+        y = -DRIVE_THRESHOLD;
+    }
+
+    return (u32)y & 0x00FFFFFFU;
+}

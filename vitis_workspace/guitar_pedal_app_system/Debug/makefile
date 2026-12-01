@@ -17,13 +17,13 @@ RMDIR = rm -rf
 SDCARD_GEN = sdcard_gen
 GENERATE_BIF = ::scw::generate_bif
 
-XPFM_PATH = C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+XPFM_PATH = C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
 SYS_CONFIG = guitar_pedal_platform
 DOMAINS = standalone_domain
-BIF_PATH = C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+BIF_PATH = C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
 
-BITSTREAM_PATH = C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
-SD_FILES = --elf C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
+BITSTREAM_PATH = C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+SD_FILES = --elf C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf,ps7_cortexa9_0
 
 #
 # primary build targets
@@ -33,7 +33,7 @@ all: sd_card
 
 sd_card:
 	-@echo Generating bif file for the system project
-	generate_system_bif.bat 53237 ${XPFM_PATH} ${DOMAINS} ${BIF_PATH}
+	generate_system_bif.bat 63641 ${XPFM_PATH} ${DOMAINS} ${BIF_PATH}
 	${SDCARD_GEN} --xpfm ${XPFM_PATH} --sys_config ${SYS_CONFIG} --bif ${BIF_PATH} --bitstream ${BITSTREAM_PATH} ${SD_FILES}
 
 clean:

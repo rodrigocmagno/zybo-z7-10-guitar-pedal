@@ -1,0 +1,12 @@
+#ifndef PSN50_EFFECTS_H_
+#define PSN50_EFFECTS_H_
+
+#include "xil_types.h"
+
+#define DRIVE_GAIN_MIN     6U
+#define DRIVE_GAIN_MAX     8U
+#define DRIVE_GAIN_DEFAULT 3U
+
+u32 effect_drive(u32 sample, u32 gain);
+
+#endif

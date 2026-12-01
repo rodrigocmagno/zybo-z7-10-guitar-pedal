@@ -11,6 +11,7 @@ RM := rm -rf
 -include src/userio/subdir.mk
 -include src/intc/subdir.mk
 -include src/iic/subdir.mk
+-include src/effects/subdir.mk
 -include src/dma/subdir.mk
 -include src/audio/subdir.mk
 -include src/subdir.mk
@@ -45,7 +46,7 @@ main-build: guitar_pedal_app.elf secondary-outputs
 guitar_pedal_app.elf: $(OBJS) ../src/lscript.ld $(USER_OBJS)
 	@echo 'Building target: $@'
 	@echo 'Invoking: ARM v7 gcc linker'
-	arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf" $(OBJS) $(USER_OBJS) $(LIBS)
+	arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/sw/guitar_pedal_platform/standalone_domain/bsplib/lib -o "guitar_pedal_app.elf" $(OBJS) $(USER_OBJS) $(LIBS)
 	@echo 'Finished building target: $@'
 	@echo ' '
 

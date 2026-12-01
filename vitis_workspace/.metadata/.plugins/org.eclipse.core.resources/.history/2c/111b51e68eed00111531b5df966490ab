@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="guitar_pedal_app" location="C:/PSN50-VF/vitis_workspace/guitar_pedal_app" platform="C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm" platformUID="xilinx:zybo-z7-10::0.0(custom)" systemProject="guitar_pedal_app_system" sysConfig="guitar_pedal_platform" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="0b70dcef7c7d836c36eb88b46b92b87d">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1822909710">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1627732434" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

@@ -2,8 +2,8 @@
  * Application state shared with the DMA interrupt handlers.
  * Based on demo.h (Sam Lowe, Copyright 2015, Digilent Inc.).
  */
-#ifndef PSN50_MAIN_H_
-#define PSN50_MAIN_H_
+#ifndef MAIN_H_
+#define MAIN_H_
 
 #include "xil_types.h"
 

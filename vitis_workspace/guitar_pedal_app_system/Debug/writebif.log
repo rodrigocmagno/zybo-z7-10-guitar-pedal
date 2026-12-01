@@ -25,3 +25,48 @@ TRACE::2026-12-01.14:13:07::SCWBifWriter::proc[0] : ps7_cortexa9_0
 TRACE::2026-12-01.14:13:07::SCWBifWriter::Device type is : zynq
 TRACE::2026-12-01.14:13:07::SCWBifWriter::Writing BIF to file : C:/PSN50-VF/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
 TRACE::2026-12-01.14:13:07::SCWBifWriter::Writing the Zynq Baremetal bif 
+TRACE::2026-12-01.15:13:17::SCWBifWriter::Found the complete platform C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+TRACE::2026-12-01.15:13:17::SCWBifWriter::hardware databse : audio_system_wrapper_0
+TRACE::2026-12-01.15:13:17::SCWBifWriter::bitstream found in the design
+TRACE::2026-12-01.15:13:17::SCWBifWriter::Found a baremetal domain, proc: ps7_cortexa9_0
+TRACE::2026-12-01.15:13:17::SCWBifWriter::proc type : 
+TRACE::2026-12-01.15:13:17::SCWBifWriter::proc[0] : ps7_cortexa9_0
+TRACE::2026-12-01.15:13:17::SCWBifWriter::Device type is : zynq
+TRACE::2026-12-01.15:13:17::SCWBifWriter::Writing BIF to file : C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+TRACE::2026-12-01.15:13:17::SCWBifWriter::Writing the Zynq Baremetal bif 
+TRACE::2026-12-01.16:30:34::SCWBifWriter::Found the complete platform C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+TRACE::2026-12-01.16:30:34::SCWBifWriter::hardware databse : audio_system_wrapper_0
+TRACE::2026-12-01.16:30:34::SCWBifWriter::bitstream found in the design
+TRACE::2026-12-01.16:30:34::SCWBifWriter::Found a baremetal domain, proc: ps7_cortexa9_0
+TRACE::2026-12-01.16:30:34::SCWBifWriter::proc type : 
+TRACE::2026-12-01.16:30:34::SCWBifWriter::proc[0] : ps7_cortexa9_0
+TRACE::2026-12-01.16:30:34::SCWBifWriter::Device type is : zynq
+TRACE::2026-12-01.16:30:34::SCWBifWriter::Writing BIF to file : C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+TRACE::2026-12-01.16:30:34::SCWBifWriter::Writing the Zynq Baremetal bif 
+TRACE::2026-12-01.16:33:39::SCWBifWriter::Found the complete platform C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+TRACE::2026-12-01.16:33:39::SCWBifWriter::hardware databse : audio_system_wrapper_0
+TRACE::2026-12-01.16:33:39::SCWBifWriter::bitstream found in the design
+TRACE::2026-12-01.16:33:39::SCWBifWriter::Found a baremetal domain, proc: ps7_cortexa9_0
+TRACE::2026-12-01.16:33:39::SCWBifWriter::proc type : 
+TRACE::2026-12-01.16:33:39::SCWBifWriter::proc[0] : ps7_cortexa9_0
+TRACE::2026-12-01.16:33:39::SCWBifWriter::Device type is : zynq
+TRACE::2026-12-01.16:33:39::SCWBifWriter::Writing BIF to file : C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+TRACE::2026-12-01.16:33:39::SCWBifWriter::Writing the Zynq Baremetal bif 
+TRACE::2026-12-01.16:42:02::SCWBifWriter::Found the complete platform C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+TRACE::2026-12-01.16:42:02::SCWBifWriter::hardware databse : audio_system_wrapper_0
+TRACE::2026-12-01.16:42:02::SCWBifWriter::bitstream found in the design
+TRACE::2026-12-01.16:42:02::SCWBifWriter::Found a baremetal domain, proc: ps7_cortexa9_0
+TRACE::2026-12-01.16:42:02::SCWBifWriter::proc type : 
+TRACE::2026-12-01.16:42:02::SCWBifWriter::proc[0] : ps7_cortexa9_0
+TRACE::2026-12-01.16:42:02::SCWBifWriter::Device type is : zynq
+TRACE::2026-12-01.16:42:02::SCWBifWriter::Writing BIF to file : C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+TRACE::2026-12-01.16:42:02::SCWBifWriter::Writing the Zynq Baremetal bif 
+TRACE::2026-12-01.18:15:01::SCWBifWriter::Found the complete platform C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/guitar_pedal_platform.xpfm
+TRACE::2026-12-01.18:15:02::SCWBifWriter::hardware databse : audio_system_wrapper_0
+TRACE::2026-12-01.18:15:02::SCWBifWriter::bitstream found in the design
+TRACE::2026-12-01.18:15:02::SCWBifWriter::Found a baremetal domain, proc: ps7_cortexa9_0
+TRACE::2026-12-01.18:15:02::SCWBifWriter::proc type : 
+TRACE::2026-12-01.18:15:02::SCWBifWriter::proc[0] : ps7_cortexa9_0
+TRACE::2026-12-01.18:15:02::SCWBifWriter::Device type is : zynq
+TRACE::2026-12-01.18:15:02::SCWBifWriter::Writing BIF to file : C:/Users/benteslp/Documents/A/zybo-z7-10-guitar-pedal/vitis_workspace/guitar_pedal_app_system/Debug/system.bif
+TRACE::2026-12-01.18:15:02::SCWBifWriter::Writing the Zynq Baremetal bif 

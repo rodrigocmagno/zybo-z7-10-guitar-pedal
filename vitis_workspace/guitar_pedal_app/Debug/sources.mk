@@ -18,6 +18,7 @@ ELFSIZE :=
 SUBDIRS := \
 src/audio \
 src/dma \
+src/effects \
 src/iic \
 src/intc \
 src \
