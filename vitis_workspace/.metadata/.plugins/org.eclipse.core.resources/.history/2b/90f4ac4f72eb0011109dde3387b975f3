@@ -1,0 +1,90 @@
+/******************************************************************************
+ * @file audio.c
+ * Audio driver.
+ *
+ * @authors RoHegbeC
+ *
+ * @date 2014-Oct-30
+ *
+ * @copyright
+ * (c) 2015 Copyright Digilent Incorporated
+ * All Rights Reserved
+ *
+ * This program is free software; distributed under the terms of BSD 3-clause
+ * license ("Revised BSD License", "New BSD License", or "Modified BSD License")
+ *
+ * Redistribution and use in source and binary forms, with or without modification,
+ * are permitted provided that the following conditions are met:
+ *
+ * 1. Redistributions of source code must retain the above copyright notice, this
+ *    list of conditions and the following disclaimer.
+ * 2. Redistributions in binary form must reproduce the above copyright notice,
+ *    this list of conditions and the following disclaimer in the documentation
+ *    and/or other materials provided with the distribution.
+ * 3. Neither the name(s) of the above-listed copyright holder(s) nor the names
+ *    of its contributors may be used to endorse or promote products derived
+ *    from this software without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ * AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ * ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ * SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ * CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ * OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *
+ * Modified for PSN50-VF: SSM2603 LINE IN / headphone audio driver.
+ *****************************************************************************/
+
+#include "audio.h"
+#include "xiic.h"
+#include "xil_io.h"
+#include "xil_printf.h"
+#include "sleep.h"
+
+#if defined(XPAR_AXI_IIC_0_BASEADDR)
+#define AUDIO_IIC_BASEADDR XPAR_AXI_IIC_0_BASEADDR
+#elif defined(XPAR_IIC_0_BASEADDR)
+#define AUDIO_IIC_BASEADDR XPAR_IIC_0_BASEADDR
+#else
+#error "AXI IIC base address not found in xparameters.h"
+#endif
+
+
+#define I2S_RATE_MASK   0x07U
+#define I2S_RATE_48KHZ  0x05U
+
+XStatus fnAudioWriteToReg(u8 reg_addr, u16 data)
+{
+    u8 tx[2];
+    unsigned int sent;
+
+    if (reg_addr > 0x7FU || data > 0x1FFU) {
+        return XST_FAILURE;
+    }
+
+    tx[0] = (u8)((reg_addr << 1) | ((data >> 8) & 0x01U));
+    tx[1] = (u8)(data & 0xFFU);
+
+    sent = XIic_Send(AUDIO_IIC_BASEADDR, IIC_SLAVE_ADDR,
+                    tx, sizeof(tx), XIIC_STOP);
+
+    if (sent != sizeof(tx)) {
+        xil_printf("Audio I2C error: reg=0x%x, sent=%u/2\r\n",
+                   (unsigned int)reg_addr, sent);
+        return XST_FAILURE;
+    }
+
+    return XST_SUCCESS;
+}
+
+
+XStatus fnAudioStartupConfig(void)
+{
+    u32 clock_config;
+    unsigned int i;
+    static const struct {
+        u8 reg;

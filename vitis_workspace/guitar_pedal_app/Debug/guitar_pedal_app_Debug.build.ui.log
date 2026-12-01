@@ -1,0 +1,10 @@
+2026-12-01T14:13:03.480269800255-14:13:03 **** Incremental Build of configuration Debug for project guitar_pedal_app ****
+000-make all 
+000-make --no-print-directory pre-build
+000-a9-linaro-pre-build-step
+000-' '
+000-make --no-print-directory main-build
+000-make[1]: Nothing to be done for 'main-build'.
+00255-
+14:13:04 Build Finished (took 707ms)
+

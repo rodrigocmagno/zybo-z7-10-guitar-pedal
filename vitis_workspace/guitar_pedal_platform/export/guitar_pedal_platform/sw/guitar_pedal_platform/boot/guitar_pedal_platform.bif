@@ -1,0 +1,7 @@
+/*guitar_pedal_platform*/
+the_ROM_image:
+{
+  [bootloader]<guitar_pedal_platform/boot/fsbl.elf>
+   <bitstream> 
+  <elf,ps7_cortexa9_0>
+}

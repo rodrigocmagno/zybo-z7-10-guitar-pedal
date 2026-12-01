@@ -1,0 +1,7 @@
+16:54:56 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\PSN50-VF\temp_xsdb_launch_script.tcl
+16:55:00 INFO  : XSCT server has started successfully.
+16:55:00 INFO  : plnx-install-location is set to ''
+16:55:05 INFO  : Registering command handlers for Vitis TCF services
+16:55:10 INFO  : Successfully done setting XSCT server connection channel  
+16:55:10 INFO  : Successfully done query RDI_DATADIR 
+16:55:10 INFO  : Successfully done setting workspace for the tool. 

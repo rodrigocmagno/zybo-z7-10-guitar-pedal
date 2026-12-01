@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;guitar_pedal_app/src/userio.c&apos; to &apos;userio&apos;" description="Rename resource &apos;userio.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/userio.c" name="userio" stamp="1795901415977" updateReferences="true"/>
+</session>

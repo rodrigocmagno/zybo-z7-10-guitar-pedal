@@ -1,0 +1,216 @@
+16:56:03 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\PSN50-VF\vitis_workspace\temp_xsdb_launch_script.tcl
+16:56:05 INFO  : XSCT server has started successfully.
+16:56:05 INFO  : plnx-install-location is set to ''
+16:56:05 INFO  : Successfully done setting XSCT server connection channel  
+16:56:05 INFO  : Successfully done query RDI_DATADIR 
+16:56:05 INFO  : Successfully done setting workspace for the tool. 
+16:56:06 INFO  : Registering command handlers for Vitis TCF services
+17:04:06 INFO  : Successfully done sdx_reload_mss "C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/zynq_fsbl/zynq_fsbl_bsp/system.mss"
+17:04:06 INFO  : Successfully done sdx_reload_mss "C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/ps7_cortexa9_0/standalone_domain/bsp/system.mss"
+22:46:21 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+22:48:13 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+22:48:21 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+22:48:25 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+13:43:32 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+13:44:57 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+13:45:05 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+13:46:22 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+13:46:23 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+13:46:24 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+13:46:43 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+13:46:43 INFO  : Jtag cable 'Digilent Zybo Z7 210351B80804A' is selected.
+13:46:43 INFO  : 'jtag frequency' command is executed.
+13:46:43 INFO  : Context for 'APU' is selected.
+13:46:44 INFO  : System reset is completed.
+13:46:47 INFO  : 'after 3000' command is executed.
+13:46:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+13:46:48 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+13:46:48 INFO  : Context for 'APU' is selected.
+13:46:48 INFO  : Hardware design information is loaded from 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa'.
+13:46:48 INFO  : 'configparams force-mem-access 1' command is executed.
+13:46:48 INFO  : Context for 'APU' is selected.
+13:46:48 INFO  : Sourcing of 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl' is done.
+13:46:49 INFO  : 'ps7_init' command is executed.
+13:46:49 INFO  : 'ps7_post_config' command is executed.
+13:46:49 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+13:46:49 INFO  : The application 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+13:46:49 INFO  : 'configparams force-mem-access 0' command is executed.
+13:46:49 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1
+fpga -file C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+13:46:50 INFO  : Memory regions updated for context APU
+13:46:50 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+13:46:50 INFO  : 'con' command is executed.
+13:46:50 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+13:46:50 INFO  : Launch script is exported to file 'C:\PSN50-VF\vitis_workspace\.sdk\launch_scripts\single_application_debug\debugger_guitar_pedal_app-default.tcl'
+13:48:18 INFO  : Disconnected from the channel tcfchan#4.
+13:48:19 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+13:48:19 INFO  : Jtag cable 'Digilent Zybo Z7 210351B80804A' is selected.
+13:48:19 INFO  : 'jtag frequency' command is executed.
+13:48:19 INFO  : Context for 'APU' is selected.
+13:48:19 INFO  : System reset is completed.
+13:48:22 INFO  : 'after 3000' command is executed.
+13:48:22 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+13:48:23 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+13:48:24 INFO  : Context for 'APU' is selected.
+13:48:24 INFO  : Hardware design information is loaded from 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa'.
+13:48:24 INFO  : 'configparams force-mem-access 1' command is executed.
+13:48:24 INFO  : Context for 'APU' is selected.
+13:48:24 INFO  : Sourcing of 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl' is done.
+13:48:24 INFO  : 'ps7_init' command is executed.
+13:48:24 INFO  : 'ps7_post_config' command is executed.
+13:48:24 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+13:48:25 INFO  : The application 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+13:48:25 INFO  : 'configparams force-mem-access 0' command is executed.
+13:48:25 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1
+fpga -file C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+13:48:25 INFO  : Memory regions updated for context APU
+13:48:25 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+13:48:25 INFO  : 'con' command is executed.
+13:48:25 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+13:48:25 INFO  : Launch script is exported to file 'C:\PSN50-VF\vitis_workspace\.sdk\launch_scripts\single_application_debug\debugger_guitar_pedal_app-default.tcl'
+14:04:05 INFO  : Disconnected from the channel tcfchan#5.
+14:04:06 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+14:04:06 INFO  : Jtag cable 'Digilent Zybo Z7 210351B80804A' is selected.
+14:04:06 INFO  : 'jtag frequency' command is executed.
+14:04:06 INFO  : Context for 'APU' is selected.
+14:04:06 INFO  : System reset is completed.
+14:04:09 INFO  : 'after 3000' command is executed.
+14:04:09 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+14:04:10 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+14:04:10 INFO  : Context for 'APU' is selected.
+14:04:10 INFO  : Hardware design information is loaded from 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa'.
+14:04:10 INFO  : 'configparams force-mem-access 1' command is executed.
+14:04:10 INFO  : Context for 'APU' is selected.
+14:04:10 INFO  : Sourcing of 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl' is done.
+14:04:11 INFO  : 'ps7_init' command is executed.
+14:04:11 INFO  : 'ps7_post_config' command is executed.
+14:04:11 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+14:04:11 INFO  : The application 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+14:04:11 INFO  : 'configparams force-mem-access 0' command is executed.
+14:04:11 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1
+fpga -file C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+14:04:11 INFO  : Memory regions updated for context APU
+14:04:11 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+14:04:11 INFO  : 'con' command is executed.
+14:04:11 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+14:04:11 INFO  : Launch script is exported to file 'C:\PSN50-VF\vitis_workspace\.sdk\launch_scripts\single_application_debug\debugger_guitar_pedal_app-default.tcl'
+14:12:57 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+14:13:03 INFO  : Checking for BSP changes to sync application flags for project 'guitar_pedal_app'...
+14:13:18 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+14:13:18 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+14:13:20 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+14:13:25 INFO  : Disconnected from the channel tcfchan#6.
+14:13:26 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+14:13:27 INFO  : Jtag cable 'Digilent Zybo Z7 210351B80804A' is selected.
+14:13:27 INFO  : 'jtag frequency' command is executed.
+14:13:27 INFO  : Context for 'APU' is selected.
+14:13:27 INFO  : System reset is completed.
+14:13:30 INFO  : 'after 3000' command is executed.
+14:13:30 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1' command is executed.
+14:13:31 INFO  : FPGA configured successfully with bitstream "C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit"
+14:13:31 INFO  : Context for 'APU' is selected.
+14:13:31 INFO  : Hardware design information is loaded from 'C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa'.
+14:13:31 INFO  : 'configparams force-mem-access 1' command is executed.
+14:13:31 INFO  : Context for 'APU' is selected.
+14:13:31 INFO  : Sourcing of 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl' is done.
+14:13:32 INFO  : 'ps7_init' command is executed.
+14:13:32 INFO  : 'ps7_post_config' command is executed.
+14:13:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+14:13:32 INFO  : The application 'C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf' is downloaded to processor 'ps7_cortexa9_0'.
+14:13:32 INFO  : 'configparams force-mem-access 0' command is executed.
+14:13:32 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -nocase -filter {name =~"APU*"}
+rst -system
+after 3000
+targets -set -filter {jtag_cable_name =~ "Digilent Zybo Z7 210351B80804A" && level==0} -index 1
+fpga -file C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/bitstream/guitar_pedal_hw.bit
+targets -set -nocase -filter {name =~"APU*"}
+loadhw -hw C:/PSN50-VF/vitis_workspace/guitar_pedal_platform/export/guitar_pedal_platform/hw/guitar_pedal_hw.xsa -mem-ranges [list {0x40000000 0xbfffffff}]
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*"}
+source C:/PSN50-VF/vitis_workspace/guitar_pedal_app/_ide/psinit/ps7_init.tcl
+ps7_init
+ps7_post_config
+targets -set -nocase -filter {name =~ "*A9*#0"}
+dow C:/PSN50-VF/vitis_workspace/guitar_pedal_app/Debug/guitar_pedal_app.elf
+configparams force-mem-access 0
+----------------End of Script----------------
+
+14:13:32 INFO  : Memory regions updated for context APU
+14:13:32 INFO  : Context for processor 'ps7_cortexa9_0' is selected.
+14:13:32 INFO  : 'con' command is executed.
+14:13:32 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*A9*#0"}
+con
+----------------End of Script----------------
+
+14:13:32 INFO  : Launch script is exported to file 'C:\PSN50-VF\vitis_workspace\.sdk\launch_scripts\single_application_debug\debugger_guitar_pedal_app-default.tcl'
+14:43:08 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\Rodrigo Magno\Documents\PSN50\zybo-z7-10-guitar-pedal\vitis_workspace\temp_xsdb_launch_script.tcl
+14:43:10 ERROR : (XSDB Server)couldn't read file "C:\Users\Rodrigo": no such file or directory
+
+14:43:11 ERROR : Workspace location C:\Users\Rodrigo Magno\Documents\PSN50\zybo-z7-10-guitar-pedal\vitis_workspace contains spaces. Please switch to a workspace without spaces in its path.
+14:43:13 INFO  : Registering command handlers for Vitis TCF services

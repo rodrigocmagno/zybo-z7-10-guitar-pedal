@@ -1,0 +1,2336 @@
+/*
+
+Xilinx Vivado v2019.2 (64-bit) [Major: 2019, Minor: 2]
+SW Build: 2708876 on Wed Nov  6 21:40:23 MST 2019
+IP Build: 2700528 on Thu Nov  7 00:09:20 MST 2019
+
+Process ID (PID): 28288
+License: Customer
+
+Current time: 	Sat Nov 28 14:44:06 GMT+01:00 2026
+Time zone: 	GMT+01:00 (GMT+01:00)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 12
+
+Screen size: 1920x1080
+Screen resolution (DPI): 125
+Available screens: 1
+Available disk space: 119 GB
+Default font: family=Segoe UI,name=Segoe UI,style=plain,size=15
+
+Java version: 	9.0.4 64-bit
+Java home: 	C:/Xilinx/Vivado/2019.2/tps/win64/jre9.0.4
+Java executable location: 	C:/Xilinx/Vivado/2019.2/tps/win64/jre9.0.4/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	Rodrigo Magno
+User home directory: C:/Users/Rodrigo Magno
+User working directory: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw
+User country: 	BR
+User language: 	pt
+User locale: 	pt_BR
+
+RDI_BASEROOT: C:/Xilinx/Vivado
+HDI_APPROOT: C:/Xilinx/Vivado/2019.2
+RDI_DATADIR: C:/Xilinx/Vivado/2019.2/data
+RDI_BINDIR: C:/Xilinx/Vivado/2019.2/bin
+
+Vivado preferences file location: C:/Users/Rodrigo Magno/AppData/Roaming/Xilinx/Vivado/2019.2/vivado.xml
+Vivado preferences directory: C:/Users/Rodrigo Magno/AppData/Roaming/Xilinx/Vivado/2019.2/
+Vivado layouts directory: C:/Users/Rodrigo Magno/AppData/Roaming/Xilinx/Vivado/2019.2/layouts
+PlanAhead jar file location: 	C:/Xilinx/Vivado/2019.2/lib/classes/planAhead.jar
+Vivado log file location: 	C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/vivado.log
+Vivado journal file location: 	C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/vivado.jou
+Engine tmp dir: 	C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/.Xil/Vivado-28288-DESKTOP-N2CA6MJ
+
+Xilinx Environment Variables
+----------------------------
+XILINX: C:/Xilinx/Vivado/2019.2/ids_lite/ISE
+XILINX_DSP: C:/Xilinx/Vivado/2019.2/ids_lite/ISE
+XILINX_PLANAHEAD: C:/Xilinx/Vivado/2019.2
+XILINX_SDK: C:/Xilinx/Vitis/2019.2
+XILINX_VITIS: C:/Xilinx/Vitis/2019.2
+XILINX_VIVADO: C:/Xilinx/Vivado/2019.2
+XILINX_VIVADO_HLS: C:/Xilinx/Vivado/2019.2
+
+
+GUI allocated memory:	212 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 707 MB
+
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// bB (cr):  Open Project : addNotify
+// Opening Vivado Project: C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.xpr. Version: Vivado v2019.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.xpr 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 713 MB. GUI used memory: 50 MB. Current time: 11/28/26, 2:44:08 PM GMT+01:00
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 62 MB (+62844kb) [00:00:14]
+// [Engine Memory]: 713 MB (+596265kb) [00:00:14]
+// [GUI Memory]: 75 MB (+9814kb) [00:00:14]
+// [GUI Memory]: 99 MB (+21218kb) [00:00:15]
+// [GUI Memory]: 107 MB (+3490kb) [00:00:16]
+// WARNING: HEventQueue.dispatchEvent() is taking  2665 ms.
+// Tcl Message: open_project C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.xpr 
+// Tcl Message: INFO: [Project 1-313] Project file moved from 'C:/Users/Rodrigo Magno/zybo-z7-10-guitar-pedal-hw' since last save. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.2/data/ip'. 
+// Tcl Message: open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:07 . Memory (MB): peak = 763.660 ; gain = 57.480 
+// Project name: zybo-z7-10-guitar-pedal-hw; location: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw; part: xc7z010clg400-1
+// [Engine Memory]: 760 MB (+11284kb) [00:00:16]
+dismissDialog("Open Project"); // bB (cr)
+// Tcl Message: update_compile_order -fileset sources_1 
+// PAPropertyPanels.initPanels (audio_system.bd) elapsed time: 0.2s
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system (audio_system.bd)]", 1, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system (audio_system.bd), audio_system_axi_dma_0_0 (audio_system_axi_dma_0_0.xci)]", 2, false, false, false, false, false, true); // B (F, cr) - Double Click
+// bB (cr):  Open Block Design : addNotify
+// TclEventType: LOAD_FEATURE
+// Tcl Message: open_bd_design {C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/audio_system.bd} 
+// TclEventType: RSB_CHANGE_CURRENT_DIAGRAM
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: LOAD_FEATURE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// Tcl Message: Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0 
+// Tcl Message: Adding component instance block -- xilinx.com:ip:axi_dma:7.1 - axi_dma_0 
+// Tcl Message: Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - ps7_0_axi_periph Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_OPEN_DIAGRAM
+// [Engine Memory]: 817 MB (+20768kb) [00:00:25]
+// Tcl Message: Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_100M Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - axi_mem_intercon Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar Adding component instance block -- xilinx.com:ip:axi_iic:2.0 - axi_iic_0 Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0 Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - xlconcat_0 Successfully read diagram <audio_system> from BD file <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/audio_system.bd> 
+// HMemoryUtils.trashcanNow. Engine heap size: 848 MB. GUI used memory: 56 MB. Current time: 11/28/26, 2:44:23 PM GMT+01:00
+// TclEventType: RSB_OPEN_DIAGRAM
+// [Engine Memory]: 893 MB (+36116kb) [00:00:30]
+// [GUI Memory]: 113 MB (+137kb) [00:00:31]
+// WARNING: HEventQueue.dispatchEvent() is taking  2242 ms.
+// TclEventType: RSB_CONNECTION_CHANGE
+// Elapsed time: 11 seconds
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+// TclEventType: RSB_LOCK_CHANGE
+// Tcl Message: open_bd_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:11 . Memory (MB): peak = 934.934 ; gain = 100.613 
+dismissDialog("Open Block Design"); // bB (cr)
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // S (aI, cr)
+// Elapsed time: 11 seconds
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// [GUI Memory]: 119 MB (+1014kb) [00:01:42]
+// Elapsed time: 61 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_SETTINGS, "Settings"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_OPEN_BLOCK_DESIGN, "Open Block Design"); // af (cr)
+selectMenu(PAResourceCommand.PACommandNames_SIMULATION_RUN, "Run Simulation"); // aa (cr)
+selectMenu(PAResourceCommand.PACommandNames_SIMULATION_RUN, "Run Simulation"); // aa (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_OPEN_BLOCK_DESIGN, "Open Block Design"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_SETTINGS, "Settings"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FLOW, "Flow"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_EDIT, "Edit"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+// Elapsed time: 12 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {set_property} {"C:/PSN50-VF/} {ip_repo"] [current_project] }'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "set_property ip_repo_paths [list \"C:/PSN50-VF/ip_repo\"] [current_project]", true); // aF (ac, cr)
+// Tcl Command: 'set_property ip_repo_paths [list "C:/PSN50-VF/ip_repo"] [current_project]'
+// Tcl Command: 'set_property ip_repo_paths [list "C:/PSN50-VF/ip_repo"] [current_project]'
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: PROJECT_CHANGE
+// Tcl Message: set_property ip_repo_paths [list "C:/PSN50-VF/ip_repo"] [current_project] 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Tcl Command: 'rdi::match_options {update_ip_catalog} {rebuild}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "update_ip_catalog -rebuild", true); // aF (ac, cr)
+// Tcl Command: 'update_ip_catalog -rebuild'
+// Tcl Command: 'update_ip_catalog -rebuild'
+// TclEventType: CREATE_IP_CATALOG
+// TclEventType: RSB_BITABEN_IPREPODATA_REFRESH
+// TclEventType: CREATE_IP_CATALOG
+// Tcl Message: update_ip_catalog -rebuild 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/PSN50-VF/ip_repo'. 
+// Tcl Message: 1 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_ipdefs *d_axi_i2s_audio*", true); // aF (ac, cr)
+// Tcl Command: 'get_ipdefs *d_axi_i2s_audio*'
+// [Engine Memory]: 941 MB (+3494kb) [00:02:42]
+// Tcl Command: 'get_ipdefs *d_axi_i2s_audio*'
+// Tcl Message: get_ipdefs *d_axi_i2s_audio* 
+// Tcl Message: digilentinc.com:user:d_axi_i2s_audio:2.0 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+selectButton(PAResourceQtoS.SystemBuilderView_ADD_IP, "System_RSB_ADD_IP"); // E (f, cr)
+setText("PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE_SEARCH_FIELD", "audio"); // OverlayTextField (ay, ResizableWindow)
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "d_axi_i2s_audio_v2_0", 3, "d_axi_i2s_audio_v2_0", 0, false); // L (O, ResizableWindow)
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "d_axi_i2s_audio_v2_0", 3, "d_axi_i2s_audio_v2_0", 0, false); // L (O, ResizableWindow)
+expandTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "d_axi_i2s_audio_v2_0", 3); // L (O, ResizableWindow)
+selectTreeTable(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, "d_axi_i2s_audio_v2_0", 3, "d_axi_i2s_audio_v2_0", 0, false, false, false, false, false, true); // L (O, ResizableWindow) - Double Click
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_ADD_OBJECT
+// Tcl Message: startgroup 
+// Tcl Message: create_bd_cell -type ip -vlnv digilentinc.com:user:d_axi_i2s_audio:2.0 d_axi_i2s_audio_0 
+// Tcl Message: endgroup 
+// Tcl Command: 'set_property location {3 838 251} [get_bd_cells d_axi_i2s_audio_0]'
+// TclEventType: RSB_CANVAS_LOCATION
+// Tcl Message: set_property location {3 838 251} [get_bd_cells d_axi_i2s_audio_0] 
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize IP: addNotify
+// Elapsed time: 127 seconds
+selectCheckBox((HResource) null, "Enable Stream", true); // g (o, r): TRUE
+// Elapsed time: 13 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (r)
+// Tcl Command: 'set_property -dict [list CONFIG.ENABLE_STREAM {true}] [get_bd_cells d_axi_i2s_audio_0]'
+// TclEventType: RSB_PROPERTY_CHANGE
+dismissDialog("Re-customize IP"); // r (cr)
+// r (cr): Re-customize IP: addNotify
+// bB (r):  Customize IP : addNotify
+// Tcl Message: set_property -dict [list CONFIG.ENABLE_STREAM {true}] [get_bd_cells d_axi_i2s_audio_0] 
+dismissDialog("Customize IP"); // bB (r)
+// Elapsed time: 130 seconds
+selectButton(PAResourceQtoS.RSBApplyAutomationBar_RUN_CONNECTION_AUTOMATION, "Run Connection Automation"); // h (cu, cr)
+// w (cr): Run Connection Automation: addNotify
+// Elapsed time: 10 seconds
+selectCheckBoxTree(PAResourceAtoD.ApplyRSBMultiAutomationDialog_CHECKBOX_TREE, "[All Automation (1 out of 1 selected), d_axi_i2s_audio_0, AXI_L]", 2, false, false, ui.utils.TriState.True); // K (O, w)
+selectCheckBoxTree(PAResourceAtoD.ApplyRSBMultiAutomationDialog_CHECKBOX_TREE, "[All Automation (1 out of 1 selected), d_axi_i2s_audio_0]", 1, true, false, ui.utils.TriState.True); // K (O, w) - Node
+selectCheckBoxTree(PAResourceAtoD.ApplyRSBMultiAutomationDialog_CHECKBOX_TREE, "[All Automation (1 out of 1 selected), d_axi_i2s_audio_0, AXI_L]", 2, false, false, ui.utils.TriState.True); // K (O, w)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (w)
+dismissDialog("Run Connection Automation"); // w (cr)
+// TclEventType: XGUI_UPDATE_GUI_ELEMENT
+// bB (cr):  Run Connection Automation : addNotify
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: apply_bd_automation -rule xilinx.com:bd_rule:axi4 -config { Clk_master {/processing_system7_0/FCLK_CLK0 (100 MHz)} Clk_slave {Auto} Clk_xbar {/processing_system7_0/FCLK_CLK0 (100 MHz)} Master {/processing_system7_0/M_AXI_GP0} Slave {/d_axi_i2s_audio_0/AXI_L} ddr_seg {Auto} intc_ip {/ps7_0_axi_periph} master_apm {0}}  [get_bd_intf_pins d_axi_i2s_audio_0/AXI_L] 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_CONNECTION_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: XGUI_RESET_GUI_ELEMENT
+// Tcl Message: Slave segment </d_axi_i2s_audio_0/AXI_L/AXI_L_reg> is being mapped into address space </processing_system7_0/Data> at <0x43C0_0000 [ 64K ]> 
+dismissDialog("Run Connection Automation"); // bB (cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 966 MB. GUI used memory: 64 MB. Current time: 11/28/26, 2:51:59 PM GMT+01:00
+// Elapsed time: 85 seconds
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// WARNING: HEventQueue.dispatchEvent() is taking  1008 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1012 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1012 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1006 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1009 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1003 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1003 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1014 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1010 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1009 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1006 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1006 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1008 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1001 ms.
+// Elapsed time: 314 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+selectMenuItem(RDIResourceCommand.RDICommands_PASTE, "Paste"); // ai (ao, Popup.HeavyWeightWindow)
+applyEnter(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_intf_net [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S] [get_bd_intf_pins d_axi_i2s_audio_0/AXI_MM2S]"); // aF (ac, cr)
+// Tcl Command: 'connect_bd_intf_net [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S] [get_bd_intf_pins d_axi_i2s_audio_0/AXI_MM2S]'
+// Tcl Command: 'connect_bd_intf_net [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S] [get_bd_intf_pins d_axi_i2s_audio_0/AXI_MM2S]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_intf_net [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S] [get_bd_intf_pins d_axi_i2s_audio_0/AXI_MM2S] 
+// Elapsed time: 12 seconds
+selectButton(PAResourceQtoS.RSBApplyAutomationBar_RUN_CONNECTION_AUTOMATION, "Run Connection Automation"); // h (cu, cr)
+// w (cr): Run Connection Automation: addNotify
+// Elapsed time: 34 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (w)
+// TclEventType: XGUI_UPDATE_GUI_ELEMENT
+// TclEventType: RSB_CONNECTION_CHANGE
+dismissDialog("Run Connection Automation"); // w (cr)
+// TclEventType: XGUI_RESET_GUI_ELEMENT
+// Tcl Message: apply_bd_automation -rule xilinx.com:bd_rule:clkrst -config { Clk {/processing_system7_0/FCLK_CLK0 (100 MHz)} Freq {100} Ref_Clk0 {} Ref_Clk1 {} Ref_Clk2 {}}  [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK] 
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+selectButton(PAResourceCommand.PACommandNames_ZOOM_IN, "System_zoom_in"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_IN
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+// Elapsed time: 112 seconds
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// WARNING: HEventQueue.dispatchEvent() is taking  1531 ms.
+// [GUI Memory]: 125 MB (+17kb) [00:20:34]
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_intf_net [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM] [get_bd_intf_pins d_axi_i2s_audio_0/AXI_S2MM] 
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_intf_pins} {axi_dma_0/} {M_AXIS_MM2S]]}'
+// Elapsed time: 216 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]'
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]'
+// Tcl Message: get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]] 
+// Tcl Message: /axi_dma_0/M_AXIS_MM2S /d_axi_i2s_audio_0/AXI_MM2S 
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_intf_pins} {axi_dma_0/} {M_AXIS_MM2S]]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]'
+// [Engine Memory]: 994 MB (+6299kb) [00:21:31]
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]]'
+// Tcl Message: get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/M_AXIS_MM2S]] 
+// Tcl Message: /axi_dma_0/M_AXIS_MM2S /d_axi_i2s_audio_0/AXI_MM2S 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 469, 207); // dT (af, cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 994 MB. GUI used memory: 65 MB. Current time: 11/28/26, 3:05:30 PM GMT+01:00
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Elapsed time: 50 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_intf_net} {axi_dma_0/} {S_AXIS_S2MM]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_intf_net [get_bd_intf_pins d_axi_i2s_audio_0/AXI_S2MM] [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_intf_net [get_bd_intf_pins d_axi_i2s_audio_0/AXI_S2MM] [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]'
+// Tcl Command: 'connect_bd_intf_net [get_bd_intf_pins d_axi_i2s_audio_0/AXI_S2MM] [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_intf_net [get_bd_intf_pins d_axi_i2s_audio_0/AXI_S2MM] [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM] 
+// Elapsed time: 15 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 265, 223); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Elapsed time: 42 seconds
+selectMenuItem(RDIResourceCommand.RDICommands_PASTE, "Paste"); // ai (ao, Popup.HeavyWeightWindow)
+applyEnter(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]]"); // aF (ac, cr)
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]]'
+// Tcl Command: 'get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]]'
+// Tcl Message: get_bd_intf_pins -of_objects [get_bd_intf_nets -of_objects [get_bd_intf_pins axi_dma_0/S_AXIS_S2MM]] 
+// Tcl Message: /axi_dma_0/S_AXIS_S2MM /d_axi_i2s_audio_0/AXI_S2MM 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 469, 208); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 33, 173, false, false, false, true, false); // dT (af, cr) - Popup Trigger
+selectMenuItem(RDIResource.TclConsoleView_COPY, "Copy"); // ai (ao, Popup.HeavyWeightWindow)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {CLK_100MHZ_I]}'
+// Elapsed time: 58 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]'
+// Tcl Command: 'connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I] 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 139, 227); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// WARNING: HEventQueue.dispatchEvent() is taking  1003 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1011 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1006 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1008 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1011 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1002 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1007 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1004 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1011 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1003 ms.
+// Elapsed time: 72 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {CLK_100MHZ_I]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/CLK_100MHZ_I] 
+// Tcl Message: /processing_system7_0_FCLK_CLK0 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 300, 200); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ACLK]}'
+// Elapsed time: 122 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK] 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 97, 230); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ACLK]}'
+// Elapsed time: 67 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// Tcl Command: 'connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK] 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ACLK]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ACLK] 
+// Tcl Message: /processing_system7_0_FCLK_CLK0 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 231, 230); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ARESETN]}'
+// Elapsed time: 28 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN] 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Elapsed time: 15 seconds
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 172, 247); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ARESETN]}'
+// Elapsed time: 33 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN] 
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ARESETN]}'
+// Elapsed time: 11 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Message: connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN] 
+// Tcl Message: ERROR: [BD 5-4] Error: running connect_bd_net. 
+// Tcl Message: ERROR: [Common 17-39] 'connect_bd_net' failed due to earlier errors. 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {M_AXIS_S2MM_ARESETN]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Command: 'connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN]'
+// Tcl Message: connect_bd_net [get_bd_pins rst_ps7_0_100M/peripheral_aresetn] [get_bd_pins d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN] 
+// Tcl Message: ERROR: [BD 5-4] Error: running connect_bd_net. 
+// Tcl Message: ERROR: [Common 17-39] 'connect_bd_net' failed due to earlier errors. 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 331, 229); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_pins} {d_axi_i2s_audio_0/} {*RESET*}'
+// Elapsed time: 91 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_pins d_axi_i2s_audio_0/*RESET*", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_pins d_axi_i2s_audio_0/*RESET*'
+// Tcl Command: 'get_bd_pins d_axi_i2s_audio_0/*RESET*'
+// Tcl Message: get_bd_pins d_axi_i2s_audio_0/*RESET* 
+// Tcl Message: /d_axi_i2s_audio_0/AXI_L_aresetn /d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN /d_axi_i2s_audio_0/S_AXIS_MM2S_ARESETN 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 158, 230); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_pins} {/} {rst_ps7_0_100M_peripheral_aresetn]}'
+// Elapsed time: 41 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_pins -of_objects [get_bd_nets /rst_ps7_0_100M_peripheral_aresetn]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_pins -of_objects [get_bd_nets /rst_ps7_0_100M_peripheral_aresetn]'
+// Tcl Command: 'get_bd_pins -of_objects [get_bd_nets /rst_ps7_0_100M_peripheral_aresetn]'
+// Tcl Message: get_bd_pins -of_objects [get_bd_nets /rst_ps7_0_100M_peripheral_aresetn] 
+// Tcl Message: /rst_ps7_0_100M/peripheral_aresetn /ps7_0_axi_periph/S00_ARESETN /axi_dma_0/axi_resetn /ps7_0_axi_periph/M00_ARESETN /ps7_0_axi_periph/ARESETN /axi_mem_intercon/S00_ARESETN /axi_mem_intercon/M00_ARESETN /axi_mem_intercon/ARESETN /axi_iic_0/s_axi_aresetn /ps7_0_axi_periph/M01_ARESETN /axi_mem_intercon/S01_ARESETN /axi_gpio_0/s_axi_aresetn /ps7_0_axi_periph/M02_ARESETN /d_axi_i2s_audio_0/AXI_L_aresetn /ps7_0_axi_periph/M03_ARESETN /d_axi_i2s_audio_0/S_AXIS_MM2S_ARESETN /d_axi_i2s_audio_0/M_AXIS_S2MM_ARESETN 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 131, 220); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {S_AXIS_MM2S_ACLK]}'
+// Elapsed time: 26 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK] 
+// Tcl Message: /processing_system7_0_FCLK_CLK0 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "/processing_system7_0_FCLK_CLK0", true); // aF (ac, cr)
+// Tcl Command: '/processing_system7_0_FCLK_CLK0'
+// Tcl Command: '/processing_system7_0_FCLK_CLK0'
+// Tcl Message: /processing_system7_0_FCLK_CLK0 
+// Tcl Message: invalid command name "/processing_system7_0_FCLK_CLK0" 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "/processing_system7_0_FCLK_CLK0"); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "/processing_system7_0_FCLK_CLK0"); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "/processing_system7_0_FCLK_CLK0"); // aF (ac, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_nets} {d_axi_i2s_audio_0/} {S_AXIS_MM2S_ACLK]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]'
+// Tcl Command: 'get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK]'
+// Tcl Message: get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/S_AXIS_MM2S_ACLK] 
+// Tcl Message: /processing_system7_0_FCLK_CLK0 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 311, 210); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 323, 212); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 298, 198); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 304, 216); // dT (af, cr)
+// Elapsed time: 73 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 676, 193, 1570, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins d_axi_i2s_audio_0/MCLK_O] 
+// Tcl Message: endgroup 
+// Elapsed time: 75 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 872, 149, 1570, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SelectMenu_HIGHLIGHT, "Highlight"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SelectMenu_HIGHLIGHT, "Highlight"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(RDIResourceCommand.RDICommands_PROPERTIES, "External Port Properties..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: RDIResourceCommand.RDICommands_PROPERTIES
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "MCLK_O_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_mclk"); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_mclk [get_bd_ports MCLK_O_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_mclk [get_bd_ports MCLK_O_0] 
+// Elapsed time: 29 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 375, 157, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins d_axi_i2s_audio_0/BCLK_O] 
+// Tcl Message: endgroup 
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "BCLK_O_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_bclk"); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_bclk [get_bd_ports BCLK_O_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_bclk [get_bd_ports BCLK_O_0] 
+// Elapsed time: 32 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 241, 204, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] 
+// Tcl Message: endgroup 
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 577, 180, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SelectMenu_HIGHLIGHT, "Highlight"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(RDIResourceCommand.RDICommands_PROPERTIES, "External Port Properties..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: RDIResourceCommand.RDICommands_PROPERTIES
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_pblrc"); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_pblrc [get_bd_ports LRCLK_O_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_pblrc [get_bd_ports LRCLK_O_0] 
+// Elapsed time: 19 seconds
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// Elapsed time: 23 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 271, 206, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_EXPAND_COLLAPSE, "Expand/Collapse"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_EXPAND_COLLAPSE, "Expand/Collapse"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins d_axi_i2s_audio_0/SDATA_O] 
+// Tcl Message: endgroup 
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 506, 212, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SelectMenu_HIGHLIGHT, "Highlight"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(RDIResourceCommand.RDICommands_PROPERTIES, "External Port Properties..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: RDIResourceCommand.RDICommands_PROPERTIES
+// Elapsed time: 12 seconds
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "SDATA_O_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "SDATA_O_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_pbdat", true); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_pbdat [get_bd_ports SDATA_O_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_pbdat [get_bd_ports SDATA_O_0] 
+// Elapsed time: 21 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 118, 125, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+// Elapsed time: 10 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 124, 125, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins d_axi_i2s_audio_0/SDATA_I] 
+// Tcl Message: endgroup 
+setText(PAResourceQtoS.RSBNetPropPanels_NAME, "ac_recdat"); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_recdat [get_bd_nets SDATA_I_0_1]'
+// TclEventType: RSB_PROPERTY_CHANGE
+// Tcl Message: set_property name ac_recdat [get_bd_nets SDATA_I_0_1] 
+applyEnter(PAResourceQtoS.RSBNetPropPanels_NAME, "ac_recdat"); // ac (Q, cr)
+// Run Command: RDIResourceCommand.RDICommands_UNDO
+typeControlKey(null, null, 'z');
+// TclEventType: RSB_PROPERTY_CHANGE
+// Tcl Message: undo 
+// Tcl Message: INFO: [Common 17-17] undo 'set_property name ac_recdat [get_bd_nets SDATA_I_0_1]' 
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "SDATA_I_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_recdat", true); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_recdat [get_bd_ports SDATA_I_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_recdat [get_bd_ports SDATA_I_0] 
+// Elapsed time: 59 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "create_bd_port -dir O ac_reclrc", true); // aF (ac, cr)
+// Tcl Command: 'create_bd_port -dir O ac_reclrc'
+// Tcl Command: 'create_bd_port -dir O ac_reclrc'
+// TclEventType: RSB_ADD_OBJECT
+// Tcl Message: create_bd_port -dir O ac_reclrc 
+// Tcl Message: /ac_reclrc 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 155, 203); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {LRCLK_O] [get_bd_ports ac_reclrc]}'
+// Elapsed time: 10 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]"); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]"); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]"); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]"); // aF (ac, cr)
+applyEnter(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]"); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]'
+// Tcl Command: 'connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]'
+// TclEventType: RSB_CONNECTION_CHANGE
+// Tcl Message: connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc] 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 143, 215); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 179, 182); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {LRCLK_O] [get_bd_ports ac_reclrc]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]", true); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]'
+// Tcl Command: 'connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc]'
+// Tcl Message: connect_bd_net [get_bd_pins d_axi_i2s_audio_0/LRCLK_O] [get_bd_ports ac_reclrc] 
+// Tcl Message: ERROR: [BD 5-4] Error: running connect_bd_net. 
+// Tcl Message: ERROR: [Common 17-39] 'connect_bd_net' failed due to earlier errors. 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 402, 237); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Elapsed time: 11 seconds
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 723, 202); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 664, 226); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_ports} {d_axi_i2s_audio_0/} {LRCLK_O]]}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]'
+// Tcl Command: 'get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]'
+// Tcl Message: get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]] 
+// Tcl Message: /ac_pblrc /ac_reclrc 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 232, 212); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {get_bd_ports} {d_axi_i2s_audio_0/} {LRCLK_O]]}'
+// Elapsed time: 242 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]'
+// Tcl Command: 'get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]]'
+// Tcl Message: get_bd_ports -of_objects [get_bd_nets -of_objects [get_bd_pins d_axi_i2s_audio_0/LRCLK_O]] 
+// Tcl Message: /ac_pblrc /ac_reclrc 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// WARNING: HEventQueue.dispatchEvent() is taking  1868 ms.
+// Elapsed time: 247 seconds
+selectButton(PAResourceQtoS.SystemBuilderView_ADD_IP, "System_RSB_ADD_IP"); // E (f, cr)
+setText("PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE_SEARCH_FIELD", "consta"); // OverlayTextField (ay, ResizableWindow)
+applyEnter(PAResourceAtoD.CoreTreeTablePanel_CORE_TREE_TABLE, (String) null); // L (O, ResizableWindow)
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_ADD_OBJECT
+// Tcl Message: startgroup 
+// Tcl Message: create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0 
+// Tcl Message: endgroup 
+// [GUI Memory]: 132 MB (+101kb) [00:51:34]
+// HMemoryUtils.trashcanNow. Engine heap size: 994 MB. GUI used memory: 66 MB. Current time: 11/28/26, 3:35:32 PM GMT+01:00
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// r (cr): Re-customize IP: addNotify
+// Elapsed time: 39 seconds
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (r)
+dismissDialog("Re-customize IP"); // r (cr)
+// Elapsed time: 21 seconds
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 238, 146, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_MAKE_CONNECTION, "Make Connection..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_MAKE_CONNECTION
+// dC (cr): Make Connection: addNotify
+dismissDialog("Make Connection"); // dC (cr)
+selectView(PAResourceOtoP.PAViews_SYSTEM, "System", 249, 145, 1036, 391, false, false, false, true, false); // go (i, cr) - Popup Trigger
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenu(PAResourceQtoS.SystemBuilderView_PINNING, "Pinning"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS, "Make External"); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_AUTO_CONNECT_PORTS
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: startgroup 
+// Tcl Message: make_bd_pins_external  [get_bd_pins xlconstant_0/dout] 
+// Tcl Message: endgroup 
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "dout_0"); // ac (Q, cr)
+setText(PAResourceQtoS.RSBExternalPortPropPanels_NAME, "ac_muten", true); // ac (Q, cr)
+// Tcl Command: 'set_property name ac_muten [get_bd_ports dout_0]'
+// TclEventType: RSB_RENAME_OBJECT
+// TclEventType: RSB_PROPERTY_CHANGE
+// TclEventType: RSB_RENAME_OBJECT
+// Tcl Message: set_property name ac_muten [get_bd_ports dout_0] 
+// Elapsed time: 33 seconds
+unmaximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // S (aI, cr)
+maximizeView(PAResourceOtoP.PAViews_BASE_WORKSPACE, "BaseWorkspace"); // S (aI, cr)
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// Elapsed time: 28 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_TCL_CONSOLE, "Tcl Console"); // aA
+selectMenuItem(RDIResourceCommand.RDICommands_PASTE, "Paste"); // ai (ao, Popup.HeavyWeightWindow)
+// Tcl Command: 'rdi::info_commands bd::match_path'
+// Tcl Command: 'bd::match_path {connect_bd_net} {d_axi_i2s_audio_0/} {SDATA_I]}'
+applyEnter(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "connect_bd_net [get_bd_ports ac_recdat] [get_bd_pins d_axi_i2s_audio_0/SDATA_I]"); // aF (ac, cr)
+// Tcl Command: 'connect_bd_net [get_bd_ports ac_recdat] [get_bd_pins d_axi_i2s_audio_0/SDATA_I]'
+// Tcl Command: 'connect_bd_net [get_bd_ports ac_recdat] [get_bd_pins d_axi_i2s_audio_0/SDATA_I]'
+// Tcl Message: connect_bd_net [get_bd_ports ac_recdat] [get_bd_pins d_axi_i2s_audio_0/SDATA_I] 
+// Tcl Message: ERROR: [BD 5-4] Error: running connect_bd_net. 
+// Tcl Message: ERROR: [Common 17-39] 'connect_bd_net' failed due to earlier errors. 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 110, 221); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 30, 144, false, false, false, true, false); // dT (af, cr) - Popup Trigger
+selectMenuItem(RDIResource.TclConsoleView_COPY, "Copy"); // ai (ao, Popup.HeavyWeightWindow)
+// Elapsed time: 207 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "get_bd_pins -of_objects [get_bd_nets -of_objects [get_bd_ports ac_recdat]]", true); // aF (ac, cr)
+// Tcl Command: 'get_bd_pins -of_objects [get_bd_nets -of_objects [get_bd_ports ac_recdat]]'
+// Tcl Command: 'get_bd_pins -of_objects [get_bd_nets -of_objects [get_bd_ports ac_recdat]]'
+// Tcl Message: get_bd_pins -of_objects [get_bd_nets -of_objects [get_bd_ports ac_recdat]] 
+// Tcl Message: /d_axi_i2s_audio_0/SDATA_I 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 330, 197); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 332, 221); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Run Command: PAResourceCommand.PACommandNames_SAVE_RSB_DESIGN
+// TclEventType: RSB_SAVE_DIAGRAM
+// Tcl Message: save_bd_design 
+// bB (cr):  Save Design : addNotify
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// Tcl Message: Wrote  : <C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.srcs\sources_1\bd\audio_system\audio_system.bd>  Wrote  : <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ui/bd_14b44518.ui>  
+// Elapsed time: 30 seconds
+dismissDialog("Save Design"); // bB (cr)
+// Elapsed time: 19 seconds
+selectButton(PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN, "System_validate_bd_design_rsb"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN
+// Tcl Command: 'validate_bd_design'
+// TclEventType: RSB_PARAM_PROP
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// bB (cr):  Validate Design : addNotify
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: validate_bd_design 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: INFO: [Ipptcl 7-1463] No Compatible Board Interface found. Board Tab not created in customize GUI 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_PARAM_PROP
+// Tcl Message: validate_bd_design: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1085.062 ; gain = 85.270 
+// dM (cr): Critical Messages: addNotify
+// Elapsed time: 12 seconds
+dismissDialog("Validate Design"); // bB (cr)
+// Elapsed time: 95 seconds
+selectButton(PAResourceAtoD.CmdMsgDialog_OK, "OK"); // f (dM)
+dismissDialog("Critical Messages"); // dM (cr)
+// Elapsed time: 14 seconds
+unMinimizeFrame(PAResourceOtoP.PAViews_SOURCES, "Sources"); // aA
+selectMenuItem(RDIResource.FilterCheckBox_SHOW_ONLY, "Show (4) Only"); // ai (cr)
+expandTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, audio_system, General Messages, [BD 5-4] Error: running connect_bd_net.. ]", 2); // ah (O, cr)
+// Elapsed time: 61 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Address Editor", 1); // i (h, cr)
+// Elapsed time: 49 seconds
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false); // g (O, cr)
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false); // g (O, cr)
+expandTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11); // g (O, cr)
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false, false, false, false, false, true); // g (O, cr) - Double Click
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false); // g (O, cr)
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "HP0_DDR_LOWOCM", 2, false); // g (O, cr)
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false); // g (O, cr)
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false, false, false, false, false, true); // g (O, cr) - Double Click
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false, false, false, false, true, false); // g (O, cr) - Popup Trigger
+selectTreeTable(PAResourceAtoD.AddressTreeTablePanel_ADDRESS_TREE_TABLE, "processing_system7_0 ; S_AXI_HP0 ; HP0_DDR_LOWOCM ;  ;  ; ", 11, "processing_system7_0", 0, false, false, false, false, true, false); // g (O, cr) - Popup Trigger
+selectMenuItem(PAResourceQtoS.SystemBuilderMenu_ASSIGN_ADDRESS, "Assign Address"); // ai (ao, cr)
+// Tcl Command: 'assign_bd_address [get_bd_addr_segs {processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM }]'
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: assign_bd_address [get_bd_addr_segs {processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM }] 
+// Tcl Message: Slave segment </processing_system7_0/S_AXI_HP0/HP0_DDR_LOWOCM> is being mapped into address space </axi_dma_0/Data_S2MM> at <0x0000_0000 [ 1G ]> 
+// Run Command: PAResourceCommand.PACommandNames_SAVE_RSB_DESIGN
+// TclEventType: RSB_SAVE_DIAGRAM
+// bB (cr):  Save Design : addNotify
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: save_bd_design 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// Tcl Message: Wrote  : <C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.srcs\sources_1\bd\audio_system\audio_system.bd>  Wrote  : <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ui/bd_14b44518.ui>  
+// Elapsed time: 80 seconds
+dismissDialog("Save Design"); // bB (cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "System", 0); // i (h, cr)
+// Run Command: PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN
+// Tcl Command: 'validate_bd_design'
+// TclEventType: RSB_PARAM_PROP
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: validate_bd_design 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// bB (cr):  Validate Design : addNotify
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_PARAM_PROP
+// Elapsed time: 12 seconds
+dismissDialog("Validate Design"); // bB (cr)
+selectButton("OptionPane.button", "OK"); // JButton (A, G)
+selectButton(PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN, "System_validate_bd_design_rsb"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN
+selectButton(PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN, "System_validate_bd_design_rsb"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_VALIDATE_RSB_DESIGN
+// 'dK' command handler elapsed time: 5 seconds
+// Tcl Command: 'validate_bd_design -force'
+selectButton("OptionPane.button", "Rerun Validate Design"); // JButton (A, G)
+// TclEventType: RSB_PARAM_PROP
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// bB (cr):  Validate Design : addNotify
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: validate_bd_design -force 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: RSB_REMOVE_OBJECT
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: REPORT_IP_STATUS_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_PARAM_PROP
+dismissDialog("Validate Design"); // bB (cr)
+// Elapsed time: 11 seconds
+selectButton("OptionPane.button", "OK"); // JButton (A, G)
+selectButton(PAResourceCommand.PACommandNames_REGENERATE_LAYOUT, "System_regenerate_rsb_layout"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_REGENERATE_LAYOUT
+// Tcl Command: 'regenerate_bd_layout'
+// TclEventType: RSB_LAYOUT_STATE
+// TclEventType: RSB_REGENERATE_LAYOUT
+// Tcl Message: regenerate_bd_layout 
+// Elapsed time: 84 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources]", 0, true); // B (F, cr) - Node
+// Elapsed time: 64 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system (audio_system.bd)]", 1, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system (audio_system.bd)]", 1, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system (audio_system.bd)]", 1, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectMenuItem(PAResourceCommand.PACommandNames_CREATE_TOP_HDL, "Create HDL Wrapper..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_CREATE_TOP_HDL
+// a (cr): Create HDL Wrapper: addNotify
+selectRadioButton(PAResourceAtoD.AddHDLWrapperDialog_ADDED_FILE_WOULD_AUTOMATICALLY_BE_UPDATED, "Let Vivado manage wrapper and auto-update"); // a (Q, a)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (a)
+// 'ad' command handler elapsed time: 8 seconds
+// TclEventType: RSB_SCRIPT_TASK
+dismissDialog("Create HDL Wrapper"); // a (cr)
+// TclEventType: RSB_SAVE_DIAGRAM
+// Tcl Message: make_wrapper -files [get_files C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/audio_system.bd] -top 
+// Tcl Message: INFO: [BD 41-1662] The design 'audio_system.bd' is already validated. Therefore parameter propagation will not be re-run. 
+// bB (cr):  Create HDL Wrapper : addNotify
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// Tcl Message: Wrote  : <C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.srcs\sources_1\bd\audio_system\audio_system.bd>  Wrote  : <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ui/bd_14b44518.ui>  
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/synth/audio_system.v 
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/sim/audio_system.v VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hdl/audio_system_wrapper.v 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files -norecurse C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hdl/audio_system_wrapper.v 
+dismissDialog("Create HDL Wrapper"); // bB (cr)
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Elapsed time: 35 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false, false, false, false, false, true); // B (F, cr) - Double Click
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources]", 5); // B (F, cr)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Utility Sources]", 5); // B (F, cr)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Simulation Sources]", 4); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false); // B (F, cr)
+// Elapsed time: 309 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3, false, false, false, false, true, false); // B (F, cr) - Popup Trigger
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // af (ao, Popup.HeavyWeightWindow)
+selectMenuItem(PAResourceCommand.PACommandNames_EDIT_CONSTRAINT_SETS, "Edit Constraints Sets..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_EDIT_CONSTRAINT_SETS
+// at (cr): Edit Constraints Sets: addNotify
+// Elapsed time: 52 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (at)
+// 'as' command handler elapsed time: 52 seconds
+dismissDialog("Edit Constraints Sets"); // at (cr)
+// Elapsed time: 20 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectMenu(PAResourceCommand.PACommandNames_AUTO_UPDATE_HIER, "Hierarchy Update"); // af (ao, cr)
+selectMenu(PAResourceQtoS.SrcMenu_IP_HIERARCHY, "IP Hierarchy"); // af (ao, cr)
+selectMenuItem(PAResourceCommand.PACommandNames_ADD_SOURCES, "Add Sources..."); // ai (ao, cr)
+// Run Command: PAResourceCommand.PACommandNames_ADD_SOURCES
+// c (cr): Add Sources: addNotify
+selectButton("NEXT", "Next >"); // JButton (j, c)
+// Elapsed time: 27 seconds
+selectButton(PAResourceAtoD.ConstraintsChooserPanel_CREATE_FILE, "Create File"); // a (E, c)
+// Tcl Command: 'file mkdir C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1'
+// C (cr): Create Constraints File: addNotify
+// Tcl Message: file mkdir C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1 
+setText(PAResourceAtoD.CreateConstraintsFilePanel_FILE_NAME, (String) null); // ac (D, C)
+setText(PAResourceAtoD.CreateConstraintsFilePanel_FILE_NAME, "zybo_z7_10_audio"); // ac (D, C)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (C)
+dismissDialog("Create Constraints File"); // C (cr)
+selectButton("FINISH", "Finish"); // JButton (j, c)
+// 'h' command handler elapsed time: 42 seconds
+// Tcl Command: 'file mkdir C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1/new'
+dismissDialog("Add Sources"); // c (cr)
+// Tcl Message: file mkdir C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1/new 
+// Tcl Message: close [ open C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1/new/zybo_z7_10_audio.xdc w ] 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: add_files -fileset constrs_1 C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/constrs_1/new/zybo_z7_10_audio.xdc 
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1]", 3); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, zybo_z7_10_audio.xdc]", 4, false); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, zybo_z7_10_audio.xdc]", 4, false, false, false, false, false, true); // B (F, cr) - Double Click
+typeControlKey((HResource) null, "zybo_z7_10_audio.xdc", 'v'); // ch (w, cr)
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 56 seconds
+selectCodeEditor("zybo_z7_10_audio.xdc", 68, 201); // ch (w, cr)
+selectCodeEditor("zybo_z7_10_audio.xdc", 68, 201, false, false, false, false, true); // ch (w, cr) - Double Click
+typeControlKey((HResource) null, "zybo_z7_10_audio.xdc", 'v'); // ch (w, cr)
+typeControlKey((HResource) null, "zybo_z7_10_audio.xdc", 'v'); // ch (w, cr)
+// Elapsed time: 14 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "System", 0); // i (h, cr)
+// Elapsed time: 11 seconds
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v), audio_system_i : audio_system (audio_system.bd)]", 2, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v), audio_system_i : audio_system (audio_system.bd)]", 2, true, false, false, false, true, false); // B (F, cr) - Popup Trigger - Node
+selectMenuItem(PAResourceCommand.PACommandNames_CREATE_TOP_HDL, "Create HDL Wrapper..."); // ai (ao, Popup.HeavyWeightWindow)
+// Run Command: PAResourceCommand.PACommandNames_CREATE_TOP_HDL
+// a (cr): Create HDL Wrapper: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (a)
+// 'ad' command handler elapsed time: 3 seconds
+// TclEventType: RSB_SCRIPT_TASK
+dismissDialog("Create HDL Wrapper"); // a (cr)
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// bB (cr):  Create HDL Wrapper : addNotify
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: RSB_SCRIPT_TASK
+// Tcl Message: make_wrapper -files [get_files C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/audio_system.bd] -top 
+// Tcl Message: INFO: [BD 41-1662] The design 'audio_system.bd' is already validated. Therefore parameter propagation will not be re-run. 
+// Tcl Message: Wrote  : <C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.srcs\sources_1\bd\audio_system\audio_system.bd>  Wrote  : <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ui/bd_14b44518.ui>  
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/synth/audio_system.v 
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/sim/audio_system.v VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hdl/audio_system_wrapper.v 
+dismissDialog("Create HDL Wrapper"); // bB (cr)
+// TclEventType: FILE_SET_CHANGE
+// Elapsed time: 49 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true, false, false, false, false, true); // B (F, cr) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true); // B (F, cr) - Node
+typeControlKey((HResource) null, "audio_system_wrapper.v", 'c'); // ch (w, cr)
+// Elapsed time: 67 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "zybo_z7_10_audio.xdc", 2); // i (h, cr)
+selectCodeEditor("zybo_z7_10_audio.xdc", 307, 76); // ch (w, cr)
+selectCodeEditor("zybo_z7_10_audio.xdc", 307, 76, false, false, false, false, true); // ch (w, cr) - Double Click
+selectCodeEditor("zybo_z7_10_audio.xdc", 307, 76); // ch (w, cr)
+typeControlKey((HResource) null, "zybo_z7_10_audio.xdc", 'v'); // ch (w, cr)
+selectCodeEditor("zybo_z7_10_audio.xdc", 373, 276); // ch (w, cr)
+// Elapsed time: 13 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis, Run Synthesis]", 14, false); // u (O, cr)
+// Run Command: PAResourceCommand.PACommandNames_RUN_SYNTHESIS
+// f (cr): Launch Runs: addNotify
+selectComboBox(PAResourceItoN.NumJobsChooser_NUMBER_OF_JOBS, "12", 11); // e (be, f)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bB (cr):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cr)
+// TclEventType: RSB_SCRIPT_TASK
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: DG_GRAPH_STALE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RSB_SAVE_DIAGRAM
+// TclEventType: RSB_SCRIPT_TASK
+// [GUI Memory]: 138 MB (+40kb) [01:20:39]
+// Tcl Message: launch_runs synth_1 -jobs 12 
+// Tcl Message: INFO: [BD 41-1662] The design 'audio_system.bd' is already validated. Therefore parameter propagation will not be re-run. 
+// Tcl Message: Wrote  : <C:\PSN50-VF\zybo-z7-10-guitar-pedal-hw\zybo-z7-10-guitar-pedal-hw.srcs\sources_1\bd\audio_system\audio_system.bd>  Wrote  : <C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ui/bd_14b44518.ui>  
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/synth/audio_system.v 
+// Tcl Message: VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/sim/audio_system.v VHDL Output written to : C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hdl/audio_system_wrapper.v 
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 . 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: BDCELL_LOCK_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_dma_0 . INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/xbar . INFO: [BD 41-1029] Generation completed for the IP Integrator block rst_ps7_0_100M . INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_mem_intercon/xbar . INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_iic_0 . INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_gpio_0 . INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconcat_0 . 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: BDCELL_LOCK_CHANGE
+// TclEventType: RSB_LOCK_CHANGE
+// TclEventType: IP_LOCK_CHANGE
+// TclEventType: FILE_SET_CHANGE
+// Tcl Message: INFO: [IP_Flow 19-1972] Upgraded fifo_32 from FIFO Generator 12.0 to FIFO Generator 13.2 
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// Tcl Message: INFO: [IP_Flow 19-1972] Upgraded fifo_4 from FIFO Generator 12.0 to FIFO Generator 13.2 INFO: [BD 41-1029] Generation completed for the IP Integrator block d_axi_i2s_audio_0 . INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 . 
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc . 
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_mem_intercon/s00_couplers/auto_us . 
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_mem_intercon/s01_couplers/auto_us . 
+// Tcl Message: INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_mem_intercon/m00_couplers/auto_pc . 
+// Tcl Message: Exporting to file C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hw_handoff/audio_system.hwh Generated Block Design Tcl file C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/hw_handoff/audio_system_bd.tcl Generated Hardware Definition File C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/synth/audio_system.hwdef 
+// Tcl Message: INFO: [IP_Flow 19-5642] Done with IP cache export for multiple IPs 
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_NEW
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_ADD
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Sat Nov 28 16:05:05 2026] Launched synth_1... Run output will be captured here: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.runs/synth_1/runme.log 
+// Tcl Message: launch_runs: Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 1293.613 ; gain = 42.512 
+// 'k' command handler elapsed time: 36 seconds
+// Elapsed time: 31 seconds
+dismissDialog("Starting Design Runs"); // bB (cr)
+// TclEventType: RUN_STATUS_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 994 MB. GUI used memory: 73 MB. Current time: 11/28/26, 4:05:34 PM GMT+01:00
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 1553 ms. Increasing delay to 3000 ms.
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// [GUI Memory]: 146 MB (+969kb) [01:22:34]
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// [GUI Memory]: 166 MB (+12747kb) [01:22:51]
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// aj (cr): Synthesis Completed: addNotify
+// Elapsed time: 461 seconds
+dismissDialog("Synthesis Completed"); // aj (cr)
+// Elapsed time: 535 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "open_run synth_1", true); // aF (ac, cr)
+// Tcl Command: 'open_run synth_1'
+// Tcl Command: 'open_run synth_1'
+// HMemoryUtils.trashcanNow. Engine heap size: 1,053 MB. GUI used memory: 88 MB. Current time: 11/28/26, 4:21:42 PM GMT+01:00
+// Tcl Message: open_run synth_1 
+// Tcl Message: Design is defaulting to impl run constrset: constrs_1 Design is defaulting to synth run part: xc7z010clg400-1 
+// [Engine Memory]: 1,054 MB (+11168kb) [01:37:47]
+// bB (cr):  Tcl Command Line : addNotify
+// WARNING: HTimer (ActiveMsgMonitor Process Messages Timer) is taking 386ms to process. Increasing delay to 2000 ms.
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: POWER_CNS_STALE
+// TclEventType: POWER_REPORT_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: LOC_CONSTRAINT_REMOVE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: PLACEDB_MODIFIY_PRE
+// TclEventType: LOC_CONSTRAINT_ADD
+// TclEventType: SIGNAL_MODIFY
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: TIMING_RESULTS_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: READ_XDC_FILE_START
+// TclEventType: READ_XDC_FILE_END
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 1,924 MB. GUI used memory: 88 MB. Current time: 11/28/26, 4:22:01 PM GMT+01:00
+// [Engine Memory]: 1,924 MB (+857292kb) [01:38:05]
+// [Engine Memory]: 2,047 MB (+27361kb) [01:38:06]
+// TclEventType: DESIGN_NEW
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// Device: addNotify
+// DeviceView Instantiated
+// WARNING: HEventQueue.dispatchEvent() is taking  2159 ms.
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.218 . Memory (MB): peak = 1521.855 ; gain = 0.000 
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 164 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2019.2 INFO: [Project 1-570] Preparing netlist for logic optimization 
+// Tcl Message: Parsing XDC File [c:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ip/audio_system_processing_system7_0_0/audio_system_processing_system7_0_0.xdc] for cell 'audio_system_i/processing_system7_0/inst' Finished Parsing XDC File [c:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ip/audio_system_processing_system7_0_0/audio_system_processing_system7_0_0.xdc] for cell 'audio_system_i/processing_system7_0/inst' Parsing XDC File [c:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/ip/audio_system_axi_dma_0_0/audio_system_axi_dma_0_0.xdc] for cell 'audio_system_i/axi_dma_0/U0' 
+// Tcl Message: INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s). 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2217.664 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 7 instances were transformed.   IOBUF => IOBUF (IBUF, OBUFT): 2 instances   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances   RAM32X1D => RAM32X1D (RAMD32(x2)): 1 instance   
+// Device view-level: 0,0
+// Tcl Message: open_run: Time (s): cpu = 00:00:26 ; elapsed = 00:00:22 . Memory (MB): peak = 2243.223 ; gain = 901.680 
+// Tcl Message: design_1 
+// [GUI Memory]: 176 MB (+1751kb) [01:38:09]
+// RouteApi: Init Delay Mediator Swing Worker Finished
+// Elapsed time: 23 seconds
+dismissDialog("Tcl Command Line"); // bB (cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Tcl Command: 'foreach p [get_ports *] {;     puts "$p -> [get_property PACKAGE_PIN $p]"; }'
+// Tcl Command: 'foreach p [get_ports *] {;     puts "$p -> [get_property PACKAGE_PIN $p]"; }'
+// Tcl Message: foreach p [get_ports *] {     puts "$p -> [get_property PACKAGE_PIN $p]" } 
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 1, 136); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Elapsed time: 140 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Implementation, Run Implementation]", 29, false); // u (O, cr)
+// Run Command: PAResourceCommand.PACommandNames_RUN_IMPLEMENTATION
+// f (cr): Launch Runs: addNotify
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// bB (cr):  Starting Design Runs : addNotify
+dismissDialog("Launch Runs"); // f (cr)
+// Tcl Message: launch_runs impl_1 -jobs 12 
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2243.223 ; gain = 0.000 
+// Tcl Message: INFO: [Timing 38-480] Writing timing data to binary archive. 
+// Tcl Message: Writing placer database... Writing XDEF routing. Writing XDEF routing logical nets. Writing XDEF routing special nets. 
+// Tcl Message: Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 2252.703 ; gain = 9.480 
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// Tcl Message: [Sat Nov 28 16:24:57 2026] Launched impl_1... Run output will be captured here: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.runs/impl_1/runme.log 
+// 'c' command handler elapsed time: 6 seconds
+dismissDialog("Starting Design Runs"); // bB (cr)
+// TclEventType: RUN_STATUS_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 2,068 MB. GUI used memory: 119 MB. Current time: 11/28/26, 4:25:02 PM GMT+01:00
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // af (cr)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // af (cr)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// aj (cr): Implementation Completed: addNotify
+// Elapsed time: 253 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (aj)
+dismissDialog("Implementation Completed"); // aj (cr)
+expandTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis]", 13); // u (O, cr)
+collapseTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Synthesis]", 13); // u (O, cr)
+// Elapsed time: 37 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "open_run impl_1", true); // aF (ac, cr)
+// Tcl Command: 'open_run impl_1'
+// Tcl Command: 'open_run impl_1'
+// Tcl Message: open_run impl_1 
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,098 MB. GUI used memory: 121 MB. Current time: 11/28/26, 4:30:13 PM GMT+01:00
+// bB (cr):  Tcl Command Line : addNotify
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: POWER_CNS_STALE
+// TclEventType: SDC_CONSTRAINT_ADD
+// TclEventType: FLOORPLAN_MODIFY
+// TclEventType: DESIGN_NEW
+// HMemoryUtils.trashcanNow. Engine heap size: 2,251 MB. GUI used memory: 121 MB. Current time: 11/28/26, 4:30:18 PM GMT+01:00
+// [Engine Memory]: 2,252 MB (+107360kb) [01:46:23]
+// TclEventType: DESIGN_NEW
+// TclEventType: HFED_INIT_ROUTE_STORAGE_COMPLETED
+// RouteApi::loadEngineXgd elapsed time: 1.3s
+// Device: addNotify
+// DeviceView Instantiated
+// WARNING: HEventQueue.dispatchEvent() is taking  1510 ms.
+// Tcl Message: Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.475 . Memory (MB): peak = 2306.855 ; gain = 0.000 
+// TclEventType: CURR_DESIGN_SET
+// Tcl Message: INFO: [Netlist 29-17] Analyzing 154 Unisim elements for replacement INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds INFO: [Project 1-479] Netlist was created with Vivado 2019.2 INFO: [Project 1-570] Preparing netlist for logic optimization INFO: [Timing 38-478] Restoring timing data from binary archive. INFO: [Timing 38-479] Binary timing data restore complete. INFO: [Project 1-856] Restoring constraints from binary archive. INFO: [Project 1-853] Binary constraint restore complete. 
+// Tcl Message: Reading XDEF placement. Reading placer database... Reading XDEF routing. 
+// Tcl Message: Read XDEF File: Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2507.148 ; gain = 0.000 
+// Tcl Message: Restored from archive | CPU: 3.000000 secs | Memory: 0.000000 MB | 
+// Tcl Message: Finished XDEF File Restore: Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2507.148 ; gain = 0.000 Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2507.148 ; gain = 0.000 
+// Tcl Message: INFO: [Project 1-111] Unisim Transformation Summary:   A total of 10 instances were transformed.   IOBUF => IOBUF (IBUF, OBUFT): 2 instances   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances   RAM32X1D => RAM32X1D (RAMD32(x2)): 1 instance    SRLC32E => SRL16E: 3 instances  
+// Device view-level: 0,0
+// Tcl Message: open_run: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 2615.586 ; gain = 324.047 
+// Tcl Message: impl_1 
+// [Engine Memory]: 2,380 MB (+16164kb) [01:46:26]
+// RouteApi: Init Delay Mediator Swing Worker Finished
+dismissDialog("Tcl Command Line"); // bB (cr)
+// Tcl Command: 'rdi::info_commands {report_timing_summary*}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "report_timing_summary", true); // aF (ac, cr)
+// Tcl Command: 'report_timing_summary'
+// Tcl Command: 'report_timing_summary'
+// Tcl Message: report_timing_summary 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// TclEventType: TIMING_RESULTS_STALE
+// bB (cr):  Tcl Command Line : addNotify
+dismissDialog("Tcl Command Line"); // bB (cr)
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 244, 201); // dT (af, cr)
+// Elapsed time: 25 seconds
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// [GUI Memory]: 185 MB (+663kb) [01:50:04]
+// WARNING: HEventQueue.dispatchEvent() is taking  1094 ms.
+// Tcl Command: 'rdi::info_commands {report_bus_skew*}'
+// Elapsed time: 263 seconds
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "report_bus_skew", true); // aF (ac, cr)
+// Tcl Command: 'report_bus_skew'
+// Tcl Command: 'report_bus_skew'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, (String) null); // aF (ac, cr)
+// Tcl Message: report_bus_skew 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// Elapsed time: 11 seconds
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 312, 152); // dT (af, cr)
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 433, 170); // dT (af, cr)
+// Elapsed time: 19 seconds
+selectButton(RDIResource.TclConsoleView_CLEAR_ALL_OUTPUT_IN_TCL_CONSOLE, "Tcl Console_remove"); // E (f, cr)
+selectButton("OptionPane.button", "Yes"); // JButton (A, G)
+// Tcl Command: 'rdi::info_commands {report_bus_skew*}'
+setText(RDIResource.CommandsInput_TYPE_TCL_COMMAND_HERE, "report_bus_skew", true); // aF (ac, cr)
+// Tcl Command: 'report_bus_skew'
+// Tcl Command: 'report_bus_skew'
+// Tcl Message: report_bus_skew 
+// Tcl Message: INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max. INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs 
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 130 MB. Current time: 11/28/26, 4:35:58 PM GMT+01:00
+selectCodeEditor(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, 262, 129); // dT (af, cr)
+typeControlKey(RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR, "RDIResource.TclConsoleView_TCL_CONSOLE_CODE_EDITOR", 'c'); // dT (af, cr)
+// Elapsed time: 162 seconds
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Generate Bitstream]", 16, false); // u (O, cr)
+// Run Command: PAResourceCommand.PACommandNames_RUN_BITGEN
+// f (cr): Launch Runs: addNotify
+selectComboBox(PAResourceItoN.NumJobsChooser_NUMBER_OF_JOBS, "12", 11); // e (be, f)
+selectComboBox(PAResourceItoN.NumJobsChooser_NUMBER_OF_JOBS, "12", 11); // e (be, f)
+selectComboBox(PAResourceItoN.NumJobsChooser_NUMBER_OF_JOBS, "12", 11); // e (be, f)
+selectComboBox(PAResourceItoN.NumJobsChooser_NUMBER_OF_JOBS, "12", 11); // e (be, f)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (f)
+// 'cw' command handler elapsed time: 19 seconds
+dismissDialog("Launch Runs"); // f (cr)
+// TclEventType: RUN_LAUNCH
+// TclEventType: RUN_MODIFY
+// bB (cr):  Generate Bitstream : addNotify
+// Tcl Message: launch_runs impl_1 -to_step write_bitstream -jobs 12 
+// Tcl Message: [Sat Nov 28 16:39:02 2026] Launched impl_1... Run output will be captured here: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.runs/impl_1/runme.log 
+dismissDialog("Generate Bitstream"); // bB (cr)
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// aj (cr): Bitstream Generation Completed: addNotify
+// Elapsed time: 70 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (aj)
+dismissDialog("Bitstream Generation Completed"); // aj (cr)
+// Elapsed time: 64 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CONSTRAINTS, "Constraints"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IMPORT, "Import"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectTab((HResource) null, (HResource) null, "Sources", 0); // aL (aI, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, zybo_z7_10_audio.xdc]", 4, false); // B (F, cr)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints, constrs_1, zybo_z7_10_audio.xdc]", 4, false, false, false, false, false, true); // B (F, cr) - Double Click
+collapseTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2); // B (F, cr)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Constraints]", 2); // B (F, cr)
+// Elapsed time: 16 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CONSTRAINTS, "Constraints"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CONSTRAINTS, "Constraints"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CONSTRAINTS, "Constraints"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_CHECKPOINT, "Checkpoint"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IP, "IP"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TEXT_EDITOR, "Text Editor"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IMPORT, "Import"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_EXPORT, "Export"); // af (cr)
+selectMenuItem(PAResourceCommand.PACommandNames_EXPORT_HARDWARE, "Export Hardware..."); // ai (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+// Run Command: PAResourceCommand.PACommandNames_EXPORT_HARDWARE
+// Z (cr): Export Hardware: addNotify
+selectCheckBox(PAResourceItoN.NewExportHardwareDialog_INCLUDE_BITSTREAM, "Include bitstream", true); // g (Q, Z): TRUE
+// Elapsed time: 24 seconds
+setFolderChooser("C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw");
+// Elapsed time: 35 seconds
+setText("XSA file name:", "guitar_pedal_hw"); // ac (Q, Z)
+setText("XSA file name:", "guitar_pedal_hw."); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.x"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.xs"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.xsa"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.xsa"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.xsa 4"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw.xsa 4."); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", (String) null); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "audio_system_wrapper"); // ac (Q, Z)
+typeControlKey(null, null, 'z');
+setText("XSA file name:", "guitar_pedal_hw"); // ac (Q, Z)
+selectButton(RDIResource.BaseDialog_OK, "OK"); // a (Z)
+// 'm' command handler elapsed time: 78 seconds
+dismissDialog("Export Hardware"); // Z (cr)
+// bB (cr):  Export Hardware : addNotify
+// Tcl Message: write_hw_platform -fixed -force  -include_bit -file C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/guitar_pedal_hw.xsa 
+// Tcl Message: INFO: [Vivado 12-4895] Creating Hardware Platform: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/guitar_pedal_hw.xsa ... 
+// Tcl Message: INFO: [Hsi 55-2053] elapsed time for repository (C:/Xilinx/Vivado/2019.2/data\embeddedsw) loading 2 seconds 
+// Tcl Message: INFO: [Vivado 12-4896] Successfully created Hardware Platform: C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/guitar_pedal_hw.xsa 
+// Tcl Message: write_hw_platform: Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2716.875 ; gain = 63.000 
+// Elapsed time: 10 seconds
+dismissDialog("Export Hardware"); // bB (cr)
+// WARNING: HEventQueue.dispatchEvent() is taking  1927 ms.
+// Elapsed time: 559 seconds
+selectCodeEditor("zybo_z7_10_audio.xdc", 352, 64); // ch (w, cr)
+// Elapsed time: 56 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IO, "IO"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_REPORTS, "Reports"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_FLOORPLANNING, "Floorplanning"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_IO_PLANNING, "I/O Planning"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_TIMING, "Timing"); // af (cr)
+selectMenu(RDIResourceCommand.RDICommands_CUSTOM_COMMANDS, "Custom Commands"); // af (cr)
+selectMenuItem((HResource) null, "Launch Vitis"); // ai (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_TOOLS, "Tools"); // aa (q, cr)
+// bB (cr):  Launch Vitis : addNotify
+// 'X' command handler elapsed time: 3 seconds
+dismissDialog("Launch Vitis"); // bB (cr)
+// WARNING: HEventQueue.dispatchEvent() is taking  1420 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 1064 ms. Increasing delay to 3192 ms.
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 2339 ms. Increasing delay to 7017 ms.
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 2259 ms. Increasing delay to 4000 ms.
+// [GUI Memory]: 194 MB (+43kb) [02:20:08]
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 132 MB. Current time: 11/28/26, 5:06:00 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1082 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  10798708 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 130 MB. Current time: 11/28/26, 8:23:55 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/28/26, 10:03:40 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1193 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/28/26, 10:33:43 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  10801708 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/29/26, 1:51:17 AM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/29/26, 10:18:19 AM GMT+01:00
+// Elapsed time: 62709 seconds
+selectCodeEditor("zybo_z7_10_audio.xdc", 235, 239); // ch (w, cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/29/26, 10:48:20 AM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/29/26, 11:18:23 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1897 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/29/26, 11:48:27 AM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/29/26, 12:18:30 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  36367 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  4451550 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/29/26, 1:43:56 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  2556 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 121 MB. Current time: 11/29/26, 4:21:13 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/29/26, 4:51:17 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1907 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  55251 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1574 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2600 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  10800993 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 120 MB. Current time: 11/29/26, 8:18:13 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1567 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 120 MB. Current time: 11/30/26, 7:37:03 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1931 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2493084 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 120 MB. Current time: 11/30/26, 8:19:07 AM GMT+01:00
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 2494147 ms. Increasing delay to 7482441 ms.
+// Elapsed time: 79261 seconds
+selectCodeEditor("zybo_z7_10_audio.xdc", 196, 85); // ch (w, cr)
+// Elapsed time: 1540 seconds
+selectMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+selectMenu(PAResourceItoN.MainMenuMgr_PROJECT, "Project"); // af (cr)
+dismissMenu(PAResourceItoN.MainMenuMgr_FILE, "File"); // aa (q, cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 8:49:10 AM GMT+01:00
+// TclEventType: DESIGN_STALE
+// TclEventType: FILE_SET_CHANGE
+// WARNING: HEventQueue.dispatchEvent() is taking  1668 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/30/26, 9:19:13 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  2649 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 9:49:16 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1916 ms.
+// Elapsed time: 4782 seconds
+selectCodeEditor("zybo_z7_10_audio.xdc", 444, 65); // ch (w, cr)
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 10:53:45 AM GMT+01:00
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 78 ms. Decreasing delay to 2078 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/30/26, 11:23:48 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  2179 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  4470310 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/30/26, 12:53:48 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  1146 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  10800307 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 4:00:40 PM GMT+01:00
+// WARNING: HSwingWorker (Refresh Filesets Swing Worker) is taking 20238264 ms. Increasing delay to 60714792 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1350 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/30/26, 9:38:03 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 10:08:05 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 10:38:08 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 11/30/26, 11:08:11 PM GMT+01:00
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 11/30/26, 11:38:15 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  38194878 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 12/1/26, 10:21:00 AM GMT+01:00
+// WARNING: HSwingWorker (Update Runs Swing Worker) is taking 3589 ms. Increasing delay to 5000 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1771 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  1505 ms.
+// WARNING: HEventQueue.dispatchEvent() is taking  2102716 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 12/1/26, 11:09:11 AM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  3961549 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 129 MB. Current time: 12/1/26, 12:25:46 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  2326 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 12/1/26, 12:55:49 PM GMT+01:00
+// WARNING: HEventQueue.dispatchEvent() is taking  50334 ms.
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 128 MB. Current time: 12/1/26, 1:32:31 PM GMT+01:00
+// Elapsed time: 98854 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "audio_system_wrapper.v", 3); // i (h, cr)
+selectCodeEditor("audio_system_wrapper.v", 219, 82); // ch (w, cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Device", 1); // i (h, cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // i (h, cr)
+// Elapsed time: 35 seconds
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "zybo_z7_10_audio.xdc", 2); // i (h, cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "audio_system_wrapper.v", 3); // i (h, cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "Project Summary", 0); // i (h, cr)
+// Elapsed time: 1174 seconds
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v)]", 1, true, false, false, false, false, true); // B (F, cr) - Double Click - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v), audio_system_i : audio_system (audio_system.bd)]", 2, true); // B (F, cr) - Node
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v), audio_system_i : audio_system (audio_system.bd)]", 2, true, false, false, false, false, true); // B (F, cr) - Double Click - Node
+// bB (cr):  Open Block Design : addNotify
+// TclEventType: RSB_OPEN_DIAGRAM
+// WARNING: HEventQueue.dispatchEvent() is taking  1407 ms.
+// Tcl Message: open_bd_design {C:/PSN50-VF/zybo-z7-10-guitar-pedal-hw/zybo-z7-10-guitar-pedal-hw.srcs/sources_1/bd/audio_system/audio_system.bd} 
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // v
+dismissDialog("Open Block Design"); // bB (cr)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, audio_system_wrapper (audio_system_wrapper.v), audio_system_i : audio_system (audio_system.bd)]", 2); // B (F, cr)
+selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "System", 0); // i (h, cr)
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// O (cr):  Re-customize IP : addNotify
+// r (cr): Re-customize IP: addNotify
+// cl (r): Configuration Presets: addNotify
+dismissDialog("Re-customize IP"); // O (cr)
+selectButton("MIO Configuration", "MIO Configuration"); // k (ch, r)
+expandTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals", 1); // aW (O, r)
+// Elapsed time: 13 seconds
+selectButton("Clock Configuration", "Clock Configuration"); // k (ch, r)
+expandTreeTable(PAResourceAtoD.ClkConfigTreeTablePanel_CLK_CONFIG_TREE_TABLE, "IO Peripheral Clocks ; IO Peripheral Clocks ; IO Peripheral Clocks ; IO Peripheral Clocks ; IO Peripheral Clocks ; IO Peripheral Clocks", 1); // A (O, r)
+// Elapsed time: 11 seconds
+expandTreeTable(PAResourceAtoD.ClkConfigTreeTablePanel_CLK_CONFIG_TREE_TABLE, "CAN ; CAN ; CAN ; CAN ; CAN ; CAN", 8); // A (O, r)
+// [GUI Memory]: 205 MB (+683kb) [71:10:26]
+// Elapsed time: 63 seconds
+selectButton("MIO Configuration", "MIO Configuration"); // k (ch, r)
+selectTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "UART 1 ; MIO 48 .. 49 ;  ;  ;  ;  ;  ; ", 9, "MIO 48 .. 49", 1, true); // aW (O, r) - Node
+selectTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "UART 1 ; MIO 48 .. 49 ;  ;  ;  ;  ;  ; ", 9, (String) null, 3, true); // aW (O, r) - Node
+// Elapsed time: 77 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (r)
+dismissDialog("Re-customize IP"); // r (cr)
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+// Elapsed time: 25 seconds
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 152 MB. Current time: 12/1/26, 2:02:34 PM GMT+01:00
+// Tcl Command: 'set_property location {5 1619 197} [get_bd_cells processing_system7_0]'
+// TclEventType: RSB_CANVAS_LOCATION
+// Tcl Message: set_property location {5 1619 197} [get_bd_cells processing_system7_0] 
+// Run Command: PAResourceCommand.PACommandNames_CUSTOMIZE_RSB_BLOC
+// O (cr):  Re-customize IP : addNotify
+// r (cr): Re-customize IP: addNotify
+// cl (r): Configuration Presets: addNotify
+// Elapsed time: 369 seconds
+dismissDialog("Re-customize IP"); // O (cr)
+selectButton("MIO Configuration", "MIO Configuration"); // k (ch, r)
+expandTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces", 0); // aW (O, r)
+collapseTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces ; Memory Interfaces", 0); // aW (O, r)
+selectTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals", 1, "I/O Peripherals", 0, true); // aW (O, r) - Node
+expandTreeTable(PAResourceItoN.MIOConfigTreeTablePanel_MIO_CONFIG_TREE_TABLE, "I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals ; I/O Peripherals", 1); // aW (O, r)
+selectButton("Peripheral I/O Pins", "Peripheral I/O Pins"); // k (ch, r)
+// [GUI Memory]: 230 MB (+15949kb) [71:19:55]
+// [GUI Memory]: 253 MB (+12144kb) [71:20:28]
+// Elapsed time: 272 seconds
+selectButton(RDIResource.BaseDialog_CANCEL, "Cancel"); // a (r)
+dismissDialog("Re-customize IP"); // r (cr)
+selectButton(PAResourceCommand.PACommandNames_ZOOM_FIT, "System_zoom_fit"); // E (f, cr)
+// Run Command: PAResourceCommand.PACommandNames_ZOOM_FIT
+// HMemoryUtils.trashcanNow. Engine heap size: 2,389 MB. GUI used memory: 191 MB. Current time: 12/1/26, 2:32:37 PM GMT+01:00
