@@ -60,15 +60,17 @@ typedef enum {
     MODE_COUNT
 } control_mode_t;
 
+static u32 boost_enabled = 0U;
 static control_mode_t current_mode = MODE_VOLUME;
 static const char * const mode_names[] = {
     "Master Volume", "Drive", "Tremolo", "Delay", "Chorus"
 };
 
 static u32 drive_gain = DRIVE_GAIN_DEFAULT;
-
+static u32 delay_time_ms = DELAY_TIME_DEFAULT_MS;
 static u32 tremolo_rate_hz = TREMOLO_RATE_DEFAULT;
 static u32 tremolo_phase = 0U;
+static u32 chorus_depth_ms = CHORUS_DEPTH_DEFAULT_MS;
 
 static const char * const effect_names[] = {
     "Drive",
@@ -132,52 +134,65 @@ static void apply_volume_to_block(u32 *buf, unsigned int num_words,
     }
 }
 
-
-static u32 delay_mock(u32 sample)
+static void process_effects(u32 *buffer, unsigned int size, u32 switches)
 {
-    return sample;
-}
+    unsigned int i;
+    u32 left;
+    u32 right;
+    u32 tremolo_gain_q8;
 
-static u32 chorus_mock(u32 sample)
-{
-    return sample;
-}
+    // Resets circular buffer to prevent that ancient sounds 
+    // appear when turning the effect off and on after some minutes
+    if (!(switches & 0x04U))
+        delay_reset();
 
-static void process_effects(u32 *buffer, unsigned int size,
-                            u32 switches)
-{
-    u32 tremolo_gain_q8 = 256U;
+    if (!(switches & 0x08U)) {
+        chrorus_reset();
+    }
 
-    for (unsigned int i = 0U; i < size; i++) {
+    for (i = 0U; i + 1U < size; i += 2U) {
 
-        u32 sample = buffer[i];
+        left  = buffer[i];
+        right = buffer[i + 1U];
 
-        /* SW0 : Drive */
-        if (switches & 0x01U)
-            sample = effect_drive(sample, drive_gain);
-
-        /* SW1 : Tremolo */
-        if (switches & 0x02U) {
-
-            if ((i & 1U) == 0U) {
-                tremolo_gain_q8 = tremolo_next_gain(
-                    &tremolo_phase,
-                    tremolo_rate_hz);
-            }
-
-            sample = effect_tremolo(sample,
-                                    tremolo_gain_q8);
+        /* SW0 - Drive */
+        if (switches & 0x01U) {
+            left  = effect_drive(left, drive_gain);
+            right = effect_drive(right, drive_gain);
         }
 
-        /* SW2 : Delay */
-        if (switches & 0x04U)
-            sample = delay_mock(sample);
+        /* SW1 - Tremolo */
+        if (switches & 0x02U) {
+            tremolo_gain_q8 = tremolo_next_gain(
+                &tremolo_phase,
+                tremolo_rate_hz);
 
-        /* SW3 : Chorus */
-        if (switches & 0x08U)
-            sample = chorus_mock(sample);
+            left = effect_tremolo(
+                left, tremolo_gain_q8);
 
-        buffer[i] = sample;
+            right = effect_tremolo(
+                right, tremolo_gain_q8);
+        }
+
+        /* SW2 - Delay */
+        if (switches & 0x04U) {
+            effect_delay_frame(
+                &left, &right, delay_time_ms);
+        }
+
+        /* SW3 - Chorus mockup */
+        if (switches & 0x08U) {
+            effect_chorus_frame(&left, &right, chorus_depth_ms);
+        }
+
+        /*BTN3 : Boost*/
+        if (boost_enabled) {
+            left = effect_boost(left);
+            right = effect_boost(right);
+        }
+
+        buffer[i]      = left;
+        buffer[i + 1U] = right;
     }
 }
 
@@ -199,12 +214,17 @@ static void print_current_mode(void)
             break;
 
         case MODE_TREMOLO:
-			xil_printf("Tremolo frequency: %dx Hz\r\n",
-					   (int)tremolo_rate_hz);
-			break;
+			      xil_printf("Tremolo frequency: %dx Hz\r\n",
+					             (int)tremolo_rate_hz);
+			      break;
         case MODE_DELAY:
+            xil_printf("Delay time: %d ms\r\n",
+                       (int)delay_time_ms);
+
+            break;
         case MODE_CHORUS:
-            xil_printf("Parameter not implemented yet\r\n");
+            xil_printf("Chorus depth: %d ms\r\n",
+                       (int)chorus_depth_ms);
             break;
 
         default:
@@ -247,9 +267,30 @@ static void adjust_parameter(int direction)
             break;
 
         case MODE_DELAY:
+            if (direction > 0 &&
+                delay_time_ms < DELAY_TIME_MAX_MS)
+                delay_time_ms += DELAY_TIME_STEP_MS;
+
+            else if (direction < 0 &&
+                     delay_time_ms > DELAY_TIME_MIN_MS)
+                delay_time_ms -= DELAY_TIME_STEP_MS;
+
+            xil_printf("Delay time: %d ms\r\n",
+                       (int)delay_time_ms);
+
+            break;
         case MODE_CHORUS:
-            xil_printf("%s parameter not implemented yet\r\n",
-                       mode_names[current_mode]);
+            if (direction > 0 &&
+                chorus_depth_ms < CHORUS_DEPTH_MAX_MS)
+                ++chorus_depth_ms;
+
+            else if (direction < 0 &&
+               chorus_depth_ms > CHORUS_DEPTH_MIN_MS)
+                --chorus_depth_ms;
+
+            xil_printf("Chorus depth: %d ms\r\n",
+                       (int)chorus_depth_ms);
+
             break;
 
         default:
@@ -283,7 +324,8 @@ static void poll_controls(void)
     }
 
     if (pressed & 0x08U) {
-        xil_printf("[BTN3] Boost: not implemented yet\r\n");
+      boost_enabled ^= 1U;
+        xil_printf("[BTN3] Boost: %s\r\n", boost_enabled ? "ON" : "OFF");
     }
 
     /* SW0-SW3 - Independent effect activation. */
@@ -327,15 +369,19 @@ static void print_system_status(void)
     xil_printf("BTN0: Increase parameter\r\n");
     xil_printf("BTN1: Decrease parameter\r\n");
     xil_printf("BTN2: Select parameter\r\n");
-    xil_printf("BTN3: Boost (pending)\r\n");
+    xil_printf("BTN3: Boost toggle boost\r\n");
     xil_printf("\r\nMaster Volume: %s\r\n", volume_labels[vol_idx]);
     xil_printf("Drive gain: %dx\r\n", (int)drive_gain);
-    xil_printf("Tremolo rate: %d Hz\r\n",
-               (int)tremolo_rate_hz);
+    xil_printf("Tremolo rate: %d Hz\r\n", (int)tremolo_rate_hz);
+    xil_printf("Delay time: %d ms\r\n", (int)delay_time_ms);
+    xil_printf("Boost: %s \r\n", boost_enabled ? "ON" : "OFF");
+    xil_printf("Chorus depth: %d ms\r\n", (int)chorus_depth_ms);
     for (i = 0U; i < 4U; ++i) {
-        xil_printf("%s (SW%d): %s%s\r\n", effect_names[i], (int)i,
-                   (previous_switches & (1U << i)) ? "ON" : "OFF",
-                		   (i <= 1U) ? "" : " (mockup)");
+          xil_printf("%s (SW%d): %s\r\n",
+               effect_names[i],
+               (int)i,
+               (previous_switches & (1U << i))
+               ? "ON" : "OFF");
     }
     print_current_mode();
     xil_printf("================================\r\n");
