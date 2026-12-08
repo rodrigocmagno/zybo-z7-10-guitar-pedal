@@ -147,10 +147,10 @@ static void process_effects(u32 *buffer, unsigned int size, u32 switches)
         delay_reset();
 
     if (!(switches & 0x08U)) {
-        chrorus_reset();
+    	chorus_reset();
     }
 
-    for (i = 0U; i + 1U < size; i += 2U) {
+    for (i = 0U; gi + 1U < size; i += 2U) {
 
         left  = buffer[i];
         right = buffer[i + 1U];
@@ -369,7 +369,7 @@ static void print_system_status(void)
     xil_printf("BTN0: Increase parameter\r\n");
     xil_printf("BTN1: Decrease parameter\r\n");
     xil_printf("BTN2: Select parameter\r\n");
-    xil_printf("BTN3: Boost toggle boost\r\n");
+    xil_printf("BTN3: Boost toggle\r\n");
     xil_printf("\r\nMaster Volume: %s\r\n", volume_labels[vol_idx]);
     xil_printf("Drive gain: %dx\r\n", (int)drive_gain);
     xil_printf("Tremolo rate: %d Hz\r\n", (int)tremolo_rate_hz);
