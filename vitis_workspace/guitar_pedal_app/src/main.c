@@ -150,7 +150,7 @@ static void process_effects(u32 *buffer, unsigned int size, u32 switches)
     	chorus_reset();
     }
 
-    for (i = 0U; gi + 1U < size; i += 2U) {
+    for (i = 0U; i + 1U < size; i += 2U) {
 
         left  = buffer[i];
         right = buffer[i + 1U];
@@ -341,6 +341,28 @@ static void poll_controls(void)
     previous_switches = switches;
 }
 
+static void stereo_to_dual_mono(u32 *buffer, unsigned int size)
+{
+    for (unsigned int i = 0; i + 1U < size; i += 2U) {
+
+        int32_t left = (int32_t)(buffer[i] & 0x00FFFFFFU);
+        int32_t right = (int32_t)(buffer[i + 1] & 0x00FFFFFFU);
+
+        // PCM24 to signed 32-bit
+        if (left & 0x00800000)
+            left -= 0x01000000;
+
+        if (right & 0x00800000)
+            right -= 0x01000000;
+
+        int32_t mono = (left + right)/2;
+
+        // Same signal in both channels
+        buffer[i]     = (u32)mono & 0x00FFFFFFU;
+        buffer[i + 1] = (u32)mono & 0x00FFFFFFU;
+    }
+}
+
 static void process_received_block(unsigned int index)
 {
     Xil_DCacheInvalidateRange(
@@ -357,6 +379,8 @@ static void process_received_block(unsigned int index)
         audio_buffers[index],
         BLOCK_WORDS,
         volume_levels[vol_idx]);
+
+    stereo_to_dual_mono(audio_buffers[index], BLOCK_WORDS);
 }
 
 static void print_system_status(void)
