@@ -1,5 +1,6 @@
 #include "effects.h"
 #include <stdint.h>
+#include <arm_neon.h>
 
 // Drive control variables
 #define DRIVE_THRESHOLD 786432
@@ -30,34 +31,94 @@ static u32 chorus_write_index = 0U;
 static u32 chorus_valid_frames = 0U;
 static u32 chorus_phase = 0U;
 
-u32 effect_drive(u32 sample, u32 gain)
+static inline uint32x4_t gain_clip_neon(uint32x4_t raw,
+										int32x4_t gains,
+										int32x4_t lower,
+										int32x4_t upper)
 {
-    int32_t x = (int32_t)(sample & 0x00FFFFFFU);
-    int32_t y;
+	// PCM24 to signed 32-bit
+    const uint32x4_t shifted = vshlq_n_u32(raw, 8);
 
-    /* PCM24 to signed 32-bit. */
-    if (x & 0x00800000) {
-        x -= 0x01000000;
+    const int32x4_t x = vshrq_n_s32(
+        vreinterpretq_s32_u32(shifted), 8
+    );
+
+    // Apply gain
+    int32x4_t y = vmulq_s32(x, gains);
+
+    /* Hard clipping */
+    y = vmaxq_s32(y, lower);
+    y = vminq_s32(y, upper);
+
+    /* Convert back to PCM24 */
+    return vandq_u32(
+        vreinterpretq_u32_s32(y),
+        vdupq_n_u32(0x00FFFFFFU)
+    );
+}
+
+static inline void apply_gain_clip(u32 *buffer,
+								   u32 size,
+								   int32_t gain,
+								   int32_t low,
+								   int32_t high)
+{
+    const int32x4_t gains = vdupq_n_s32(gain);
+    const int32x4_t lower = vdupq_n_s32(low);
+    const int32x4_t upper = vdupq_n_s32(high);
+
+    const u32 end = size & ~3U;
+
+    for (u32 i = 0U; i < end; i += 4U) {
+        // Load four samples
+        const uint32x4_t raw =
+            vld1q_u32(&buffer[i]);
+
+        // Process and store four samples
+        vst1q_u32(
+            &buffer[i],
+            gain_clip_neon(raw, gains, lower, upper)
+        );
     }
 
-    /* Bound the gain even if called outside the UI. */
-    if (gain < DRIVE_GAIN_MIN) {
+    if (end != size) {
+
+        uint32_t tail[4] = {0U, 0U, 0U, 0U};
+        const u32 count = size - end;
+
+        for (u32 j = 0U; j < count; ++j)
+            tail[j] = buffer[end + j];
+
+        vst1q_u32(
+            tail,
+            gain_clip_neon(
+                vld1q_u32(tail), gains, lower, upper
+            )
+        );
+
+        for (u32 j = 0U; j < count; ++j)
+            buffer[end + j] = tail[j];
+    }
+}
+
+
+void effect_drive(u32 *buffer, u32 size, u32 gain)
+{
+    // Bound the gain
+    if (gain < DRIVE_GAIN_MIN)
         gain = DRIVE_GAIN_MIN;
-    } else if (gain > DRIVE_GAIN_MAX) {
+
+    else if (gain > DRIVE_GAIN_MAX)
         gain = DRIVE_GAIN_MAX;
-    }
 
-    /* Variable gain; the product fits in int32_t for gain 1..8. */
-    y = x * (int32_t)gain;
-
-    /* Symmetric hard clipping, fixed threshold. */
-    if (y > DRIVE_THRESHOLD) {
-        y = DRIVE_THRESHOLD;
-    } else if (y < -DRIVE_THRESHOLD) {
-        y = -DRIVE_THRESHOLD;
-    }
-
-    return (u32)y & 0x00FFFFFFU;
+    // Apply drive
+    apply_gain_clip(
+        buffer,
+        size,
+        (int32_t)gain,
+        -DRIVE_THRESHOLD,
+        DRIVE_THRESHOLD
+    );
 }
 
 u32 tremolo_next_gain(u32 *phase, u32 rate_hz)
@@ -205,28 +266,15 @@ void delay_reset(void)
     delay_valid_frames = 0U;
 }
 
-u32 effect_boost(u32 sample)
+void effect_boost(u32 *buffer, u32 size)
 {
-    int32_t x = (int32_t)(sample & 0x00FFFFFFU);
-    int32_t y;
-
-    /* PCM24 to signed 32-bit */
-    if (x & 0x00800000) {
-        x -= 0x01000000;
-    }
-
-    /* Apply fixed boost gain */
-    y = x * (int32_t)BOOST_GAIN;
-
-    /* PCM24 saturation protection */
-    if (y > 8388607) {
-        y = 8388607;
-    } else if (y < -8388608) {
-        y = -8388608;
-    }
-
-    /* Convert back to PCM24 */
-    return (u32)y & 0x00FFFFFFU;
+    apply_gain_clip(
+        buffer,
+        size,
+        (int32_t)BOOST_GAIN,
+        -8388608,
+        8388607
+    );
 }
 
 static u32 chorus_next_delay_q8(u32 depth_ms)

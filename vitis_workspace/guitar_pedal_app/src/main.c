@@ -134,66 +134,72 @@ static void apply_volume_to_block(u32 *buf, unsigned int num_words,
     }
 }
 
-static void process_effects(u32 *buffer, unsigned int size, u32 switches)
+static void process_effects(u32 *buffer,
+                            unsigned int size,
+                            u32 switches)
 {
     unsigned int i;
     u32 left;
     u32 right;
     u32 tremolo_gain_q8;
 
-    // Resets circular buffer to prevent that ancient sounds 
-    // appear when turning the effect off and on after some minutes
+    const unsigned int words = size & ~1U;
+
     if (!(switches & 0x04U))
         delay_reset();
 
-    if (!(switches & 0x08U)) {
-    	chorus_reset();
+    if (!(switches & 0x08U))
+        chorus_reset();
+
+    /* SW0 - Drive NEON */
+    if (switches & 0x01U)
+        effect_drive(buffer, words, drive_gain);
+
+    /* Scalar effects */
+    if (switches & 0x0EU) {
+
+        for (i = 0U; i < words; i += 2U) {
+
+            left  = buffer[i];
+            right = buffer[i + 1U];
+
+            /* SW1 - Tremolo */
+            if (switches & 0x02U) {
+
+                tremolo_gain_q8 = tremolo_next_gain(
+                    &tremolo_phase,
+                    tremolo_rate_hz
+                );
+
+                left = effect_tremolo(
+                    left, tremolo_gain_q8
+                );
+
+                right = effect_tremolo(
+                    right, tremolo_gain_q8
+                );
+            }
+
+            /* SW2 - Delay */
+            if (switches & 0x04U)
+                effect_delay_frame(
+                    &left, &right, delay_time_ms
+                );
+
+            /* SW3 - Chorus */
+            if (switches & 0x08U)
+                effect_chorus_frame(
+                    &left, &right, chorus_depth_ms
+                );
+
+            buffer[i]      = left;
+            buffer[i + 1U] = right;
+        }
     }
 
-    for (i = 0U; i + 1U < size; i += 2U) {
-
-        left  = buffer[i];
-        right = buffer[i + 1U];
-
-        /* SW0 - Drive */
-        if (switches & 0x01U) {
-            left  = effect_drive(left, drive_gain);
-            right = effect_drive(right, drive_gain);
-        }
-
-        /* SW1 - Tremolo */
-        if (switches & 0x02U) {
-            tremolo_gain_q8 = tremolo_next_gain(
-                &tremolo_phase,
-                tremolo_rate_hz);
-
-            left = effect_tremolo(
-                left, tremolo_gain_q8);
-
-            right = effect_tremolo(
-                right, tremolo_gain_q8);
-        }
-
-        /* SW2 - Delay */
-        if (switches & 0x04U) {
-            effect_delay_frame(
-                &left, &right, delay_time_ms);
-        }
-
-        /* SW3 - Chorus mockup */
-        if (switches & 0x08U) {
-            effect_chorus_frame(&left, &right, chorus_depth_ms);
-        }
-
-        /*BTN3 : Boost*/
-        if (boost_enabled) {
-            left = effect_boost(left);
-            right = effect_boost(right);
-        }
-
-        buffer[i]      = left;
-        buffer[i + 1U] = right;
-    }
+    /* BTN3 - Boost NEON */
+    if (boost_enabled)
+        effect_boost(buffer, words);
 }
 
 static void print_current_mode(void)
