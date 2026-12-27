@@ -38,8 +38,7 @@
 void effect_drive(u32 *buffer, u32 size, u32 gain);
 
 // Tremolo
-u32 tremolo_next_gain(u32 *phase, u32 rate_hz);
-u32 effect_tremolo(u32 sample, u32 gain_q8);
+void effect_tremolo(u32 *buffer, u32 size, u32 *phase, u32 rate_hz);
 
 // Delay
 void effect_delay_frame(u32 *left, u32 *right, u32 delay_ms);

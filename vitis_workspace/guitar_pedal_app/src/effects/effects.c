@@ -121,53 +121,68 @@ void effect_drive(u32 *buffer, u32 size, u32 gain)
     );
 }
 
-u32 tremolo_next_gain(u32 *phase, u32 rate_hz)
+// Scalar LFO
+static inline u32 tremolo_next_gain(u32 *phase, u32 rate_hz)
 {
     u32 p = *phase;
-    u32 triangle;
-    u32 gain_q8;
+    const u32 triangle = (p < TREMOLO_HALF_PERIOD)
+                       ? p : TREMOLO_SAMPLE_RATE - p;
+    const u32 gain_q8 = 256U - (TREMOLO_DEPTH_Q8 * triangle)
+                               / TREMOLO_HALF_PERIOD;
+
+    p += rate_hz;
+    if (p >= TREMOLO_SAMPLE_RATE)
+        p -= TREMOLO_SAMPLE_RATE;
+    *phase = p;
+    return gain_q8;
+}
+
+static inline uint32x4_t tremolo_neon(uint32x4_t raw, u32 g0, u32 g1)
+{
+    const int32x4_t gains = vcombine_s32(vdup_n_s32((int32_t)g0),
+                                        vdup_n_s32((int32_t)g1));
+
+    const uint32x4_t shifted = vshlq_n_u32(raw, 8);
+    const int32x4_t x = vshrq_n_s32(vreinterpretq_s32_u32(shifted), 8);
+    const int32x4_t product = vmulq_s32(x, gains);
+
+    const int32x4_t sign = vshrq_n_s32(product, 31);
+    const int32x4_t bias = vandq_s32(sign, vdupq_n_s32(255));
+    const int32x4_t y = vshrq_n_s32(vaddq_s32(product, bias), 8);
+    const uint32x4_t pcm24 = vandq_u32(vreinterpretq_u32_s32(y),
+                                       vdupq_n_u32(0x00FFFFFFU));
+
+    const uint32x4_t unity = vcgeq_s32(gains, vdupq_n_s32(256));
+    return vbslq_u32(unity, raw, pcm24);
+}
+
+void effect_tremolo(u32 *buffer, u32 size, u32 *phase, u32 rate_hz)
+{
+    const u32 words = size & ~1U;
+    const u32 end = words & ~3U;
+    u32 p = *phase;
 
     if (rate_hz < TREMOLO_RATE_MIN)
         rate_hz = TREMOLO_RATE_MIN;
     else if (rate_hz > TREMOLO_RATE_MAX)
         rate_hz = TREMOLO_RATE_MAX;
 
-    /* Generate triangular waveform */
-    triangle = (p < TREMOLO_HALF_PERIOD)
-             ? p : TREMOLO_SAMPLE_RATE - p;
+    for (u32 i = 0U; i < end; i += 4U) {
+        const u32 g0 = tremolo_next_gain(&p, rate_hz);
+        const u32 g1 = tremolo_next_gain(&p, rate_hz);
+        const uint32x4_t raw = vld1q_u32(&buffer[i]);
+        vst1q_u32(&buffer[i], tremolo_neon(raw, g0, g1));
+    }
 
-    /* Calculate instantaneous gain */
-    gain_q8 = 256U - (TREMOLO_DEPTH_Q8 * triangle)
-                    / TREMOLO_HALF_PERIOD;
-
-    /* Update oscillator phase */
-    p += rate_hz;
-
-    if (p >= TREMOLO_SAMPLE_RATE)
-        p -= TREMOLO_SAMPLE_RATE;
+    // A final stereo pair needs just one gain
+    if (end < words) {
+        const u32 g = tremolo_next_gain(&p, rate_hz);
+        const uint32x2_t pair = vld1_u32(&buffer[end]);
+        const uint32x4_t raw = vcombine_u32(pair, vdup_n_u32(0U));
+        vst1_u32(&buffer[end], vget_low_u32(tremolo_neon(raw, g, g)));
+    }
 
     *phase = p;
-
-    return gain_q8;
-}
-
-u32 effect_tremolo(u32 sample, u32 gain_q8)
-{
-    int32_t x = (int32_t)(sample & 0x00FFFFFFU);
-    int32_t y;
-
-    if (gain_q8 >= 256U)
-        return sample;
-
-    /* PCM24 to signed 32-bit */
-    if (x & 0x00800000)
-        x -= 0x01000000;
-
-    /* Amplitude modulation */
-    y = (x * (int32_t)gain_q8) / 256;
-
-    /* Convert back to PCM24 */
-    return (u32)y & 0x00FFFFFFU;
 }
 
 static int32_t delay_clip24(int32_t sample)

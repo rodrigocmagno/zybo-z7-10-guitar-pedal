@@ -134,70 +134,42 @@ static void apply_volume_to_block(u32 *buf, unsigned int num_words,
     }
 }
 
-static void process_effects(u32 *buffer,
-                            unsigned int size,
-                            u32 switches)
+static void process_effects(u32 *buffer, unsigned int size, u32 switches)
 {
-    unsigned int i;
-    u32 left;
-    u32 right;
-    u32 tremolo_gain_q8;
-
     const unsigned int words = size & ~1U;
 
     if (!(switches & 0x04U))
         delay_reset();
-
     if (!(switches & 0x08U))
         chorus_reset();
 
-    /* SW0 - Drive NEON */
+    // SW0 : Drive
     if (switches & 0x01U)
         effect_drive(buffer, words, drive_gain);
 
-    /* Scalar effects */
-    if (switches & 0x0EU) {
+    //SW1 : Tremolo
+    if (switches & 0x02U)
+        effect_tremolo(buffer, words, &tremolo_phase, tremolo_rate_hz);
 
-        for (i = 0U; i < words; i += 2U) {
+    if (switches & 0x0CU) {
+        for (unsigned int i = 0U; i < words; i += 2U) {
+            u32 left = buffer[i];
+            u32 right = buffer[i + 1U];
 
-            left  = buffer[i];
-            right = buffer[i + 1U];
-
-            /* SW1 - Tremolo */
-            if (switches & 0x02U) {
-
-                tremolo_gain_q8 = tremolo_next_gain(
-                    &tremolo_phase,
-                    tremolo_rate_hz
-                );
-
-                left = effect_tremolo(
-                    left, tremolo_gain_q8
-                );
-
-                right = effect_tremolo(
-                    right, tremolo_gain_q8
-                );
-            }
-
-            /* SW2 - Delay */
             if (switches & 0x04U)
-                effect_delay_frame(
-                    &left, &right, delay_time_ms
-                );
+            	//SW2 : Delay
+                effect_delay_frame(&left, &right, delay_time_ms);
 
-            /* SW3 - Chorus */
             if (switches & 0x08U)
-                effect_chorus_frame(
-                    &left, &right, chorus_depth_ms
-                );
+            	// SW3 : Chorus
+                effect_chorus_frame(&left, &right, chorus_depth_ms);
 
             buffer[i]      = left;
             buffer[i + 1U] = right;
         }
     }
 
-    /* BTN3 - Boost NEON */
+    // BTN3 : Boost
     if (boost_enabled)
         effect_boost(buffer, words);
 }
