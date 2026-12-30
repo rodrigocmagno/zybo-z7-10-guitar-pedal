@@ -4,6 +4,18 @@ Real-time bare-metal digital guitar multi-effects processor implemented on the *
 
 ---
 
+## Hardware Architecture
+
+The Zynq-7000 Processing System (`processing_system7_0`) connects to the PL peripherals via AXI-Lite (`M_AXI_GP0`) for configuration and via High-Performance AXI (`S_AXI_HP0`) for DMA audio transfers between DDR memory and the Digilent I2S core (`d_axi_i2s_audio_0`):
+
+![Vivado Block Design](docs/vivado_block_design.png)
+
+* **Audio I/O (`d_axi_i2s_audio_0` + `axi_iic_0`):** Streams 24-bit I2S audio to/from the onboard SSM2603 codec, configured over I2C.
+* **DMA (`axi_dma_0`):** Handles S2MM (RX) and MM2S (TX) transfers with interrupts routed to the PS via `xlconcat_0` (`IRQ_F2P`).
+* **User I/O (`axi_gpio_0`):** Dual-channel AXI GPIO connected to the 4 pushbuttons (`btns_4bits`) and 4 slide switches (`sws_4bits`).
+
+---
+
 ## Audio Signal Chain
 
 Audio enters through the board's **LINE IN** jack, is captured in ping-pong DDR buffers (`1024` 32-bit words / `512` stereo frames per block, \~10.67 ms at 48 kHz), processed on the Cortex-A9 PS, and sent back via I2S TX:
