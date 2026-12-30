@@ -122,4 +122,4 @@ Block-level effects without cross-sample feedback dependencies are implemented u
 
 ## Acknowledgments
 
-Hardware I2S IP (`d_axi_i2s_audio_v2_0`) and base peripheral drivers (`audio`, `dma`, `iic`, `intc`, `userio`) are adapted from the [**Digilent Zybo Z7-10 DMA Audio Demo**][https://github.com/Digilent/Zybo-Z7-10-DMA/tree/v2018.2-1]. 
+Hardware I2S IP (`d_axi_i2s_audio_v2_0`) and base peripheral drivers (`audio`, `dma`, `iic`, `intc`, `userio`) are adapted from the [**Digilent Zybo Z7-10 DMA Audio Demo**](https://github.com/Digilent/Zybo-Z7-10-DMA/tree/v2018.2-1). 
