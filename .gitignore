@@ -20,3 +20,10 @@ vitis_workspace/.analytics
 vitis_workspace/guitar_pedal_platform/bitstream/
 vitis_workspace/guitar_pedal_platform/hw/
 vitis_workspace/guitar_pedal_platform/logs/
+.analytics
+.metadata/
+zybo-z7-10-guitar-pedal-hw/.Xil/
+zybo-z7-10-guitar-pedal-hw/vivado*
+zybo-z7-10-guitar-pedal-hw/*.cache/
+zybo-z7-10-guitar-pedal-hw/*.hw/
+zybo-z7-10-guitar-pedal-hw/*.runs/
