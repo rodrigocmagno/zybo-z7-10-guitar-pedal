@@ -1,6 +1,6 @@
 IDE.log
 RemoteSystemsTempFiles/
-vitis_workspace/.analytics/
+vitis_workspace/.analytics
 vitis_workspace/.metadata/
 vitis_workspace/.sdk/
 vitis_workspace/IDE.log
@@ -16,3 +16,7 @@ vitis_workspace/**/zynq_fsbl/
 *.o
 *.d
 *.elf
+vitis_workspace/.analytics
+vitis_workspace/guitar_pedal_platform/bitstream/
+vitis_workspace/guitar_pedal_platform/hw/
+vitis_workspace/guitar_pedal_platform/logs/
