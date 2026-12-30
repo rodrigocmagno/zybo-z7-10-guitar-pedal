@@ -1,1 +1,9 @@
+IDE.log
+RemoteSystemsTempFiles/
+vitis_workspace/*/.metadata/
+vitis_workspace/*/.Xil/
+vitis_workspace/*/Debug/
+vitis_workspace/*/Release/
+*.jou
 *.log
+*.str
