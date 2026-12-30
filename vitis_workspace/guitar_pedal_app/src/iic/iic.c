@@ -13,10 +13,12 @@
  * This program is free software; distributed under the terms of BSD 3-clause
  * license ("Revised BSD License", "New BSD License", or "Modified BSD License")
  *
- * Redistribution and use in source and binary forms, with or without modification,
+ * Redistribution and use in source and binary forms, with or without
+ modification,
  * are permitted provided that the following conditions are met:
  *
- * 1. Redistributions of source code must retain the above copyright notice, this
+ * 1. Redistributions of source code must retain the above copyright notice,
+ this
  *    list of conditions and the following disclaimer.
  * 2. Redistributions in binary form must reproduce the above copyright notice,
  *    this list of conditions and the following disclaimer in the documentation
@@ -28,7 +30,8 @@
  * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
  * AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
  * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
- * ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+ * ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+ LIABLE
  * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
  * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
  * SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
@@ -39,29 +42,29 @@
  * Modified for PSN50-VF: removed unused EEPROM/MAC support.
  *****************************************************************************/
 
-#include "xparameters.h"
 #include "iic.h"
+#include "xparameters.h"
 
 #define IIC_DEVICE_ID XPAR_AXI_IIC_0_DEVICE_ID
 
 /* Initialize the AXI IIC driver and its dynamic-mode hardware. */
-XStatus fnInitIic(XIic *psIic)
-{
-	XIic_Config *psConfig;
+XStatus fnInitIic(XIic *psIic) {
+  XIic_Config *psConfig;
 
-	// Initialize the IIC driver so that it is ready to use.
-	psConfig = XIic_LookupConfig(IIC_DEVICE_ID);
-	if (psConfig == NULL) {
-		return XST_FAILURE;
-	}
+  // Initialize the IIC driver so that it is ready to use.
+  psConfig = XIic_LookupConfig(IIC_DEVICE_ID);
+  if (psConfig == NULL) {
+    return XST_FAILURE;
+  }
 
-	if (XIic_CfgInitialize(psIic, psConfig, psConfig->BaseAddress) != XST_SUCCESS) {
-		return XST_FAILURE;
-	}
+  if (XIic_CfgInitialize(psIic, psConfig, psConfig->BaseAddress) !=
+      XST_SUCCESS) {
+    return XST_FAILURE;
+  }
 
-	if (XIic_DynamicInitialize(psIic) != XST_SUCCESS) {
-		return XST_FAILURE;
-	}
+  if (XIic_DynamicInitialize(psIic) != XST_SUCCESS) {
+    return XST_FAILURE;
+  }
 
-	return XST_SUCCESS;
+  return XST_SUCCESS;
 }

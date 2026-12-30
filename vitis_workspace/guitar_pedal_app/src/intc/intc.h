@@ -13,10 +13,12 @@
  * This program is free software; distributed under the terms of BSD 3-clause
  * license ("Revised BSD License", "New BSD License", or "Modified BSD License")
  *
- * Redistribution and use in source and binary forms, with or without modification,
+ * Redistribution and use in source and binary forms, with or without
+ modification,
  * are permitted provided that the following conditions are met:
  *
- * 1. Redistributions of source code must retain the above copyright notice, this
+ * 1. Redistributions of source code must retain the above copyright notice,
+ this
  *    list of conditions and the following disclaimer.
  * 2. Redistributions in binary form must reproduce the above copyright notice,
  *    this list of conditions and the following disclaimer in the documentation
@@ -28,7 +30,8 @@
  * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
  * AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
  * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
- * ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+ * ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+ LIABLE
  * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
  * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
  * SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
@@ -43,7 +46,8 @@
  * MODIFICATION HISTORY:
  *
  * Ver   Who          Date     Changes
- * ----- ------------ ----------- -----------------------------------------------
+ * ----- ------------ -----------
+ -----------------------------------------------
  * 1.00  Elod Gyorgy  2015-Jan-3 First release
  *
  * </pre>
@@ -55,34 +59,37 @@
 
 #include "xstatus.h"
 #ifdef XPAR_INTC_0_DEVICE_ID
- #include "xintc.h"
+#include "xintc.h"
 #else
- #include "xscugic.h"
+#include "xscugic.h"
 #endif
 
-#define RETURN_ON_FAILURE(x) if ((x) != XST_SUCCESS) return XST_FAILURE;
+#define RETURN_ON_FAILURE(x)                                                   \
+  if ((x) != XST_SUCCESS)                                                      \
+    return XST_FAILURE;
 
 /*
  * Structure for interrupt id, handler and callback reference
  */
 typedef struct {
-	u8 id;
-	XInterruptHandler handler;
-	void *pvCallbackRef;
+  u8 id;
+  XInterruptHandler handler;
+  void *pvCallbackRef;
 } ivt_t;
 
 #ifdef XPAR_INTC_0_DEVICE_ID
- XStatus fnInitInterruptController(XIntc *psIntc);
- void fnEnableInterrupts(XIntc *psIntc, const ivt_t *prgsIvt, unsigned int csIVectors);
+XStatus fnInitInterruptController(XIntc *psIntc);
+void fnEnableInterrupts(XIntc *psIntc, const ivt_t *prgsIvt,
+                        unsigned int csIVectors);
 #define intc XIntc
 #define INTC_DEVICE_ID XPAR_INTC_0_DEVICE_ID
 #else
- XStatus fnInitInterruptController(XScuGic *psIntc);
- void fnEnableInterrupts(XScuGic *psIntc, const ivt_t *prgsIvt, unsigned int csIVectors);
+XStatus fnInitInterruptController(XScuGic *psIntc);
+void fnEnableInterrupts(XScuGic *psIntc, const ivt_t *prgsIvt,
+                        unsigned int csIVectors);
 #define intc XScuGic
 #define INTC_DEVICE_ID XPAR_PS7_SCUGIC_0_DEVICE_ID
-#define INTC_HANDLER	XScuGic_InterruptHandler
+#define INTC_HANDLER XScuGic_InterruptHandler
 #endif
-
 
 #endif /* INTC_H_ */

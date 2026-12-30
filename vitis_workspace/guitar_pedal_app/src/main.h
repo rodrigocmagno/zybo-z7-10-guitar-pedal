@@ -9,10 +9,10 @@
 
 /* Keep the original DMA interface; flags are written by the ISRs. */
 typedef struct {
-    u8 u8Verbose;
-    u8 fDmaError;
-    u8 fDmaS2MMEvent;
-    u8 fDmaMM2SEvent;
+  u8 u8Verbose;
+  u8 fDmaError;
+  u8 fDmaS2MMEvent;
+  u8 fDmaMM2SEvent;
 } sDemo_t;
 
 extern volatile sDemo_t Demo;

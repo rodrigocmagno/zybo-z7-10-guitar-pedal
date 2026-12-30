@@ -5,33 +5,33 @@
 #include "xil_types.h"
 
 // Boost
-#define BOOST_GAIN              2U
+#define BOOST_GAIN 2U
 
 // Drive
-#define DRIVE_GAIN_MIN          6U
-#define DRIVE_GAIN_MAX          8U
-#define DRIVE_GAIN_DEFAULT      6U
+#define DRIVE_GAIN_MIN 6U
+#define DRIVE_GAIN_MAX 8U
+#define DRIVE_GAIN_DEFAULT 6U
 
 // Tremolo
-#define TREMOLO_SAMPLE_RATE     48000U
-#define TREMOLO_RATE_MIN        1U
-#define TREMOLO_RATE_MAX        10U
-#define TREMOLO_RATE_DEFAULT    5U
-#define TREMOLO_DEPTH_Q8        192U
+#define TREMOLO_SAMPLE_RATE 48000U
+#define TREMOLO_RATE_MIN 1U
+#define TREMOLO_RATE_MAX 10U
+#define TREMOLO_RATE_DEFAULT 5U
+#define TREMOLO_DEPTH_Q8 192U
 
 // Delay
-#define DELAY_SAMPLE_RATE       48000U
-#define DELAY_TIME_MIN_MS       100U
-#define DELAY_TIME_MAX_MS       600U
-#define DELAY_TIME_DEFAULT_MS   300U
-#define DELAY_TIME_STEP_MS      50U
+#define DELAY_SAMPLE_RATE 48000U
+#define DELAY_TIME_MIN_MS 100U
+#define DELAY_TIME_MAX_MS 600U
+#define DELAY_TIME_DEFAULT_MS 300U
+#define DELAY_TIME_STEP_MS 50U
 
 // Chorus
-#define CHORUS_SAMPLE_RATE      48000U
-#define CHORUS_BASE_DELAY_MS    15U
-#define CHORUS_RATE_HZ          1U
-#define CHORUS_DEPTH_MIN_MS     1U
-#define CHORUS_DEPTH_MAX_MS     5U
+#define CHORUS_SAMPLE_RATE 48000U
+#define CHORUS_BASE_DELAY_MS 15U
+#define CHORUS_RATE_HZ 1U
+#define CHORUS_DEPTH_MIN_MS 1U
+#define CHORUS_DEPTH_MAX_MS 5U
 #define CHORUS_DEPTH_DEFAULT_MS 3U
 
 // Drive
