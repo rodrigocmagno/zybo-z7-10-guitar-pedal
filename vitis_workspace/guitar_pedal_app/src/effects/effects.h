@@ -35,11 +35,10 @@
 #define CHORUS_DEPTH_DEFAULT_MS 3U
 
 // Drive
-u32 effect_drive(u32 sample, u32 gain);
+void effect_drive(u32 *buffer, u32 size, u32 gain);
 
 // Tremolo
-u32 tremolo_next_gain(u32 *phase, u32 rate_hz);
-u32 effect_tremolo(u32 sample, u32 gain_q8);
+void effect_tremolo(u32 *buffer, u32 size, u32 *phase, u32 rate_hz);
 
 // Delay
 void effect_delay_frame(u32 *left, u32 *right, u32 delay_ms);
@@ -50,6 +49,6 @@ void effect_chorus_frame(u32 *left, u32 *right, u32 depth_ms);
 void chorus_reset(void);
 
 // Boost
-u32 effect_boost(u32 sample);
+void effect_boost(u32 *buffer, u32 size);
 
 #endif
