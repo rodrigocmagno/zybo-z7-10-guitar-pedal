@@ -1,4 +1,4 @@
-# Zybo Z7-10 Guitar Pedal (PSN50)
+# Zybo Z7-10 Guitar Pedal
 
 Real-time bare-metal digital guitar multi-effects processor implemented on the **Digilent Zybo Z7-10** (Zynq-7000 SoC) using **Vivado / Vitis 2019.2**. Audio is streamed at **48 kHz / 24-bit PCM** over I2S using AXI DMA double buffering, with **ARM NEON SIMD** vectorization for sample-parallel DSP stages.
 
